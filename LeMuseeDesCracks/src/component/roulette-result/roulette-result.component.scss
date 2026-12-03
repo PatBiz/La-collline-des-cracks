@@ -1,0 +1,6 @@
+:host { display: block; }
+.result { min-height: 42px; display: flex; align-items: center; justify-content: center; gap: 10px; text-align: center; }
+.result-number { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid #ffffff60; border-radius: 50%; font-weight: bold; }
+.red { background: #b52731; }
+.black { background: #202124; }
+.green { background: #178348; }

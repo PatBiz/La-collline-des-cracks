@@ -1,0 +1,19 @@
+<div class="roulette" role="img" aria-label="Roulette européenne avec 37 cases numérotées">
+  <div class="pointer" aria-hidden="true"></div>
+  <div class="rim">
+    <div class="wheel"
+         [style.background]="gradient"
+         [style.transform]="'rotate(' + roulette.rotation() + 'deg)'"
+         [style.transition-duration.ms]="roulette.duration"
+         (transitionend)="onTransitionEnd($event)">
+      @for (pocket of roulette.pockets; track pocket.number; let i = $index) {
+        <div class="number" [style.transform]="'rotate(' + i * angle + 'deg)'">
+          <span>{{ pocket.number }}</span>
+        </div>
+      }
+      <div class="hub">
+        <div class="center-circle"></div>
+      </div>
+    </div>
+  </div>
+</div>
