@@ -1,0 +1,16 @@
+:host { display: block; }
+button {
+  min-width: 190px;
+  max-width: 100%;
+  padding: 12px 24px;
+  border: 1px solid #e6c27c;
+  border-radius: 8px;
+  background: #d7ad60;
+  color: #21180b;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover:not(:disabled) { background: #f0cd88; }
+button:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+button:disabled { opacity: .6; cursor: not-allowed; }

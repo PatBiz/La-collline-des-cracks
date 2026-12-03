@@ -1,0 +1,10 @@
+<div class="result" aria-live="polite" aria-atomic="true">
+  @if (roulette.result(); as result) {
+    <span class="result-number" [class]="result.color">{{ result.number }}</span>
+    <span>{{ colorLabels[result.color] }}</span>
+  } @else if (roulette.spinning()) {
+    <span>Rotation en cours…</span>
+  } @else {
+    <span>Le résultat apparaîtra ici</span>
+  }
+</div>

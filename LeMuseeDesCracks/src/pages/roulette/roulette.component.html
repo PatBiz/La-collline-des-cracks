@@ -1,0 +1,26 @@
+<div class="casino-page">
+  <header class="casino-header">
+    <h1>Le Casino des Cracks</h1>
+  </header>
+
+  <!-- Container 1 : zone centrale -->
+  <main class="casino-container">
+    <!-- Container 2 : cadre principal -->
+    <section class="casino-panel" aria-labelledby="roulette-title">
+      <h2 id="roulette-title">La roulette</h2>
+      <!-- Container 3 : contenu de la table -->
+      <div class="casino-table">
+        <!-- Container 4 : zone de jeu -->
+        <div class="roulette-container">
+          <app-roulette />
+          <app-spin-button />
+          <app-roulette-result />
+        </div>
+        <div class="placeholder" hidden>Espace disponible</div>
+      </div>
+      <div class="placeholder" hidden>Autres fonctionnalités à venir</div>
+    </section>
+  </main>
+
+  <footer class="casino-footer">Le Musée des Cracks — Casino</footer>
+</div>
