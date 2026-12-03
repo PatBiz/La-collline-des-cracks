@@ -7,7 +7,7 @@ RH-0005,Carnet de santé universel chiffré,2030,Chaque patient détient ses don
 RH-0006,Bloc opératoire téléguidé rural,2042,Des chirurgiens experts opèrent à distance dans des hôpitaux de campagne équipés de bras robotisés.,Santé,Infrastructure,Réussite,Commune,2,5
 RH-0007,Vaccin oral thermostable contre la rougeole,2031,Un vaccin en pastille qui se conserve sans réfrigérateur. La couverture vaccinale atteint les zones sans électricité.,Santé,Idée,Réussite,Commune,5,2
 RH-0008,Infirmiers volants du Sahel,2041,Un corps d'infirmiers acheminés par drones-taxis vers les villages coupés du monde pendant la saison des pluies.,Santé,Humain,Réussite,Commune,3,4
-RH-0009,Moustiques stériles anti-paludisme,2033,Des lâchers massifs de moustiques mâles stériles effondrent les populations vectrices du paludisme.,Santé,Vivant,Réussite,Commune,4,3
+RH-0009,Moustiques stériles anti-paludisme,2033,Des lâchers massifs de moustiques mâles stériles effondrent les populations vectrices du paludisme.,Santé,Vivant,Réussite,Légendaire,4,3
 RH-0010,Alliance hospitalière anti-sepsis,2034,Un réseau mondial d'hôpitaux partage un protocole commun qui divise par deux la mortalité due au sepsis.,Santé,Institution,Réussite,Commune,3,4
 RH-0011,Thérapie génique de la drépanocytose en une dose,2032,"Une injection unique corrige définitivement la drépanocytose, à un prix accessible aux pays les plus touchés.",Santé,Idée,Réussite,Peu commune,6,3
 RH-0012,Prothèse de main sensitive,2031,"Une main artificielle qui transmet au cerveau le toucher, la chaleur et la pression.",Santé,Machine,Réussite,Peu commune,4,5

@@ -1,0 +1,101 @@
+code,nom,annee,description,theme,nature,archetype,rarete,attaque,defense
+RH-0201,Pilule-caméra de diagnostic digestif,2026,"Avalée comme un comprimé, elle filme et analyse tout le tube digestif, puis se dissout sans laisser de trace.",Santé,Machine,Réussite,Commune,3,3
+RH-0202,Nanorobots dentaires anti-caries,2029,Des nanorobots contenus dans le dentifrice réparent l'émail au fil des brossages.,Santé,Machine,Réussite,Commune,4,3
+RH-0203,Bactéries intestinales anti-obésité,2030,Une cure de bactéries sélectionnées rééquilibre le métabolisme et fait reculer l'obésité infantile.,Santé,Vivant,Réussite,Commune,4,3
+RH-0204,Pharmacie autonome de village,2031,"Un distributeur réfrigéré, piloté à distance par un pharmacien, délivre les médicaments jour et nuit.",Santé,Infrastructure,Réussite,Commune,2,5
+RH-0205,Hibernation thérapeutique des grands brûlés,2033,Plonger les patients dans un état d'hibernation contrôlée laisse au corps le temps de se réparer.,Santé,Idée,Réussite,Commune,4,3
+RH-0206,Œil bionique haute définition,2035,Un implant rétinien rend une vision nette et en couleurs aux personnes aveugles.,Santé,Machine,Réussite,Peu commune,5,4
+RH-0207,Repousse des dents adultes,2037,Un médicament réveille les bourgeons dentaires dormants : une dent perdue repousse en quelques mois.,Santé,Vivant,Réussite,Peu commune,5,4
+RH-0208,Cliniques publiques de longévité,2038,Les traitements qui ralentissent le vieillissement sont remboursés et accessibles à tous.,Santé,Institution,Réussite,Peu commune,3,6
+RH-0209,Moelle épinière réparée par cellules souches,2039,Des patients paralysés depuis des années remarchent après une greffe de cellules souches.,Santé,Vivant,Réussite,Rare,7,5
+RH-0210,Rajeunissement cellulaire de dix ans,2042,Une thérapie de reprogrammation fait reculer de dix ans l'âge biologique des organes.,Santé,Idée,Réussite,Épique,9,6
+RH-0211,Imprimante 3D de pièces en apesanteur,2028,Les équipages fabriquent eux-mêmes leurs pièces de rechange en orbite au lieu d'attendre un ravitaillement.,Spatial,Machine,Réussite,Commune,3,4
+RH-0212,Port spatial maritime flottant,2030,Une plateforme en pleine mer lance des fusées loin des zones habitées.,Spatial,Infrastructure,Réussite,Commune,2,5
+RH-0213,Voiles laser de reconnaissance,2031,"Une flotte de voiles de quelques grammes, poussées par laser, file vers les confins du système solaire.",Spatial,Machine,Réussite,Commune,5,2
+RH-0214,Classe de lycéens en orbite,2036,"Pour la première fois, une classe entière de lycéens passe une semaine dans une station spatiale.",Spatial,Humain,Réussite,Commune,3,4
+RH-0215,Lichens de surface martienne,2040,Des lichens déposés par un robot survivent une saison entière à l'air libre sur Mars.,Spatial,Vivant,Réussite,Commune,4,3
+RH-0216,Bouclier magnétique anti-radiations,2038,Un champ magnétique embarqué protège les équipages des tempêtes solaires lors des longs voyages.,Spatial,Machine,Réussite,Peu commune,3,6
+RH-0217,Exploitation d'un astéroïde métallique,2041,Une mission robotisée ramène mille tonnes de nickel et de platine d'un astéroïde.,Spatial,Machine,Réussite,Peu commune,6,3
+RH-0218,Cité souterraine des tubes de lave,2044,"Des tunnels volcaniques lunaires, scellés et pressurisés, abritent laboratoires et logements.",Spatial,Infrastructure,Réussite,Peu commune,3,7
+RH-0219,Carte des continents d'une exoplanète,2045,Un télescope spatial géant dessine les océans et les continents d'une autre Terre.,Spatial,Idée,Réussite,Rare,8,4
+RH-0220,Ville lunaire de mille habitants,2046,"La Lune compte sa première ville, avec familles, école et hôpital.",Spatial,Infrastructure,Réussite,Épique,6,9
+RH-0221,Stockage thermique au sable,2026,Des silos de sable chauffé à 600 °C conservent l'énergie solaire d'été pour chauffer les villes en hiver.,Énergie,Infrastructure,Réussite,Commune,2,5
+RH-0222,Fenêtres solaires transparentes,2028,Des vitrages invisiblement photovoltaïques transforment chaque tour de bureaux en centrale électrique.,Énergie,Machine,Réussite,Commune,3,4
+RH-0223,Brigades de rénovation énergétique,2029,Des escouades organisées isolent un quartier entier en une semaine.,Énergie,Armée,Réussite,Commune,5,2
+RH-0224,Vêtements générateurs d'électricité,2030,Des tissus récupèrent l'énergie des mouvements pour recharger téléphones et capteurs médicaux.,Énergie,Machine,Réussite,Commune,4,3
+RH-0225,Façades à microalgues,2032,Des panneaux vitrés remplis d'algues produisent chaleur et biocarburant sur les murs des immeubles.,Énergie,Vivant,Réussite,Commune,3,4
+RH-0226,Réseau électrique pair-à-pair,2033,"Les foyers échangent directement leurs surplus d'électricité, sans fournisseur central.",Énergie,Infrastructure,Réussite,Peu commune,2,7
+RH-0227,Géothermie à forage plasma,2035,Un forage par plasma atteint quinze kilomètres et rend la géothermie profonde disponible partout.,Énergie,Machine,Réussite,Peu commune,5,4
+RH-0228,Batterie quantique expérimentale,2040,Une batterie exploitant des effets quantiques se recharge plus vite à mesure qu'elle grandit.,Énergie,Machine,Réussite,Peu commune,6,3
+RH-0229,Centrale osmotique d'estuaire,2037,La rencontre de l'eau douce et de l'eau salée produit une électricité continue à l'embouchure des fleuves.,Énergie,Infrastructure,Réussite,Rare,4,7
+RH-0230,Fusion compacte embarquée,2044,Un réacteur à fusion de la taille d'un conteneur propulse un navire de commerce autour du monde.,Énergie,Machine,Réussite,Rare,7,6
+RH-0231,Médiateurs numériques de proximité,2027,"Dans chaque quartier, des médiateurs accompagnent ceux que le numérique laissait de côté.",IA & informatique,Humain,Réussite,Commune,3,4
+RH-0232,Lunettes de réalité augmentée pour malvoyants,2028,"Des lunettes décrivent à voix haute visages, panneaux et obstacles.",IA & informatique,Machine,Réussite,Commune,3,4
+RH-0233,Jumeau numérique de quartier,2029,Une copie virtuelle exacte d'un quartier permet de tester chaque aménagement avant de le construire.,IA & informatique,Infrastructure,Réussite,Commune,2,5
+RH-0234,Robot d'aide aux personnes âgées,2032,"Un robot domestique aide à se lever, à cuisiner et à garder le lien avec ses proches.",IA & informatique,Machine,Réussite,Commune,3,4
+RH-0235,Archivage de données sur ADN,2033,Toutes les archives d'un pays tiennent dans un tube d'ADN synthétique conservé des millénaires.,IA & informatique,Machine,Réussite,Commune,3,4
+RH-0236,Laboratoire autonome piloté par IA,2036,Un laboratoire robotisé conduit des milliers d'expériences par nuit et rédige ses propres hypothèses.,IA & informatique,Machine,Réussite,Peu commune,6,3
+RH-0237,Ordinateur photonique,2037,"Un processeur qui calcule avec la lumière, cent fois plus économe que l'électronique.",IA & informatique,Machine,Réussite,Peu commune,5,4
+RH-0238,Parlement consultatif augmenté,2040,Une IA synthétise les avis de millions de citoyens pour éclairer chaque loi en préparation.,IA & informatique,Institution,Réussite,Peu commune,4,5
+RH-0239,Prothèse de mémoire hippocampique,2041,Un implant restaure la formation des souvenirs chez les patients atteints de troubles de la mémoire.,IA & informatique,Machine,Réussite,Rare,7,5
+RH-0240,Réplique virtuelle de la planète,2044,"Une simulation de la Terre au mètre près prévoit climat, récoltes et catastrophes des mois à l'avance.",IA & informatique,Infrastructure,Réussite,Épique,6,9
+RH-0241,Peinture radiative refroidissante,2026,Une peinture blanche renvoie la chaleur vers l'espace et rafraîchit les bâtiments sans climatisation.,Climat & environnement,Idée,Réussite,Commune,4,3
+RH-0242,Micro-forêts dans chaque école,2028,Des forêts denses de quelques centaines de mètres carrés poussent dans les cours de récréation.,Climat & environnement,Vivant,Réussite,Commune,3,4
+RH-0243,Champignons mangeurs de plastique,2029,Des champignons digèrent les déchets plastiques et les transforment en compost.,Climat & environnement,Vivant,Réussite,Commune,4,3
+RH-0244,Drones planteurs de graines,2030,Des essaims de drones replantent les forêts brûlées au rythme de cent mille graines par jour.,Climat & environnement,Machine,Réussite,Commune,4,3
+RH-0245,Plongeurs restaurateurs d'herbiers marins,2031,Des plongeurs replantent les prairies sous-marines qui abritent poissons et carbone.,Climat & environnement,Humain,Réussite,Commune,3,4
+RH-0246,Observatoire mondial du méthane,2032,Des satellites repèrent chaque fuite de méthane et l'organisme publie les responsables.,Climat & environnement,Institution,Réussite,Peu commune,3,5
+RH-0247,Nuages marins éclaircis,2037,Des navires pulvérisent des embruns qui blanchissent localement les nuages et protègent les récifs coralliens.,Climat & environnement,Machine,Réussite,Peu commune,5,4
+RH-0248,Altération accélérée des roches,2036,Du basalte broyé répandu sur les champs et les plages capte le CO2 pour des millénaires.,Climat & environnement,Idée,Réussite,Rare,7,4
+RH-0249,Pergélisol protégé par les grands troupeaux,2040,Des troupeaux de bisons et de chevaux tassent la neige et maintiennent le sol arctique gelé.,Climat & environnement,Vivant,Réussite,Rare,5,7
+RH-0250,Renaissance d'une mer intérieure asséchée,2042,Des digues et des canaux ramènent l'eau dans une mer disparue ; pêcheurs et oiseaux reviennent.,Climat & environnement,Infrastructure,Réussite,Rare,5,8
+RH-0251,Bateau-taxi à hydrofoil électrique,2028,"Des navettes fluviales volent au-dessus de l'eau, sans bruit ni vague.",Transport,Machine,Réussite,Commune,3,4
+RH-0252,Drone ambulance urbain,2029,Un drone livre un défibrillateur en moins de quatre minutes n'importe où en ville.,Transport,Machine,Réussite,Commune,4,3
+RH-0253,Pilotes de drones de secours en montagne,2030,Des pilotes spécialisés retrouvent et ravitaillent les randonneurs égarés en quelques minutes.,Transport,Humain,Réussite,Commune,3,4
+RH-0254,Dirigeable cargo solaire,2031,Des dirigeables livrent des charges lourdes dans les régions sans route.,Transport,Machine,Réussite,Commune,4,3
+RH-0255,Autoroute à recharge par induction,2032,Les véhicules électriques se rechargent en roulant grâce à des bobines enfouies sous la chaussée.,Transport,Infrastructure,Réussite,Commune,2,5
+RH-0256,Train régional à lévitation magnétique,2036,Des trains silencieux flottent au-dessus des rails et relient les villes moyennes à 400 km/h.,Transport,Infrastructure,Réussite,Peu commune,3,6
+RH-0257,Planeur cargo stratosphérique,2039,Un avion-cargo automatique plane dans la stratosphère avec quasiment aucune énergie.,Transport,Machine,Réussite,Peu commune,6,3
+RH-0258,Tunnel ferroviaire intercontinental,2043,Un tunnel sous le détroit qui sépare l'Asie de l'Amérique relie enfin les deux continents par le rail.,Transport,Infrastructure,Réussite,Rare,4,8
+RH-0259,Vol suborbital antipodal en une heure,2041,"Un vaisseau relie deux villes situées aux antipodes en une heure de vol, sans émission de carbone.",Transport,Machine,Réussite,Épique,9,5
+RH-0260,Ascenseur spatial lunaire,2046,Un câble tendu depuis la surface de la Lune hisse le fret vers l'orbite sans fusée.,Transport,Infrastructure,Réussite,Légendaire,8,9
+RH-0261,Algues comestibles de grande culture,2028,Des fermes côtières d'algues fournissent protéines et engrais sans terre ni eau douce.,Alimentation & agriculture,Vivant,Réussite,Commune,3,4
+RH-0262,Protéines fabriquées à partir de l'air,2029,Des microbes nourris de CO2 et d'hydrogène produisent une farine riche en protéines.,Alimentation & agriculture,Idée,Réussite,Commune,5,2
+RH-0263,Imprimante alimentaire de cantine,2030,Une imprimante prépare des repas adaptés aux besoins de chaque patient ou écolier.,Alimentation & agriculture,Machine,Réussite,Commune,3,4
+RH-0264,Pollinisateurs robotisés de serre,2031,De minuscules robots pollinisent les serres sans menacer les abeilles sauvages.,Alimentation & agriculture,Machine,Réussite,Commune,4,3
+RH-0265,Chefs nutritionnistes de quartier,2033,Des cuisiniers formés à la nutrition apprennent aux familles à bien manger à petit prix.,Alimentation & agriculture,Humain,Réussite,Commune,3,4
+RH-0266,Cacao cultivé en bioréacteur,2034,Des cellules de cacaoyer produisent un chocolat sans déforestation ni travail forcé.,Alimentation & agriculture,Vivant,Réussite,Peu commune,5,4
+RH-0267,Fermes océaniques flottantes,2035,"Des plateformes au large associent algues, coquillages et poissons dans un cycle sans déchet.",Alimentation & agriculture,Infrastructure,Réussite,Peu commune,3,6
+RH-0268,Serres désertiques à eau de mer,2038,Des serres refroidies et irriguées par l'eau de mer font pousser des légumes en plein désert.,Alimentation & agriculture,Infrastructure,Réussite,Rare,4,8
+RH-0269,Riz à photosynthèse C4,2041,Un riz doté de la photosynthèse du maïs double les récoltes avec moins d'eau et d'engrais.,Alimentation & agriculture,Vivant,Réussite,Épique,8,6
+RH-0270,Un milliard nourris sans terre agricole,2043,"Fermentation, serres et océan nourrissent un milliard de personnes sans un hectare de champ en plus.",Alimentation & agriculture,Idée,Réussite,Légendaire,9,8
+RH-0271,Lycéens découvreurs d'une comète,2027,Une classe de lycéens repère une comète inconnue en analysant les images d'un télescope public.,Science fondamentale,Humain,Réussite,Commune,4,2
+RH-0272,Laboratoire de physique sous une montagne,2029,Un laboratoire creusé à deux kilomètres sous la roche traque les particules les plus rares.,Science fondamentale,Infrastructure,Réussite,Commune,2,5
+RH-0273,Cartographie complète du fond des océans,2030,Chaque relief du plancher océanique est cartographié avec une précision de quelques mètres.,Science fondamentale,Idée,Réussite,Commune,4,3
+RH-0274,Antimatière transportée par camion,2032,Un piège magnétique mobile déplace de l'antimatière d'un laboratoire à un autre.,Science fondamentale,Machine,Réussite,Commune,5,2
+RH-0275,Renaissance d'un oiseau disparu,2037,Un oiseau d'une espèce éteinte depuis des siècles éclot à partir d'ADN reconstitué.,Science fondamentale,Vivant,Réussite,Commune,4,3
+RH-0276,Cellule entière simulée par ordinateur,2035,Un supercalculateur simule chaque molécule d'une cellule vivante pendant tout son cycle de vie.,Science fondamentale,Machine,Réussite,Peu commune,5,4
+RH-0277,Détecteur lunaire d'ondes gravitationnelles,2041,Des instruments posés sur la Lune entendent des collisions de trous noirs inaudibles depuis la Terre.,Science fondamentale,Infrastructure,Réussite,Peu commune,3,6
+RH-0278,Cinquième force de la nature,2039,Une expérience prouve l'existence d'une interaction fondamentale jusque-là inconnue.,Science fondamentale,Idée,Réussite,Rare,9,3
+RH-0279,Connectome humain complet,2042,Les quatre-vingt-six milliards de neurones d'un cerveau humain et leurs connexions sont cartographiés.,Science fondamentale,Idée,Réussite,Rare,8,4
+RH-0280,Fossiles microbiens confirmés sur Mars,2044,Des roches rapportées par les astronautes portent les traces indiscutables d'une vie martienne ancienne.,Science fondamentale,Idée,Réussite,Rare,8,5
+RH-0281,Agence mondiale d'alerte précoce,2028,"Chaque habitant de la planète reçoit une alerte avant une tempête, un tsunami ou une crue.",Société & paix,Institution,Réussite,Commune,3,4
+RH-0282,Semaine de quatre jours généralisée,2029,"La majorité des salariés travaillent quatre jours, sans perte de salaire ni de productivité.",Société & paix,Idée,Réussite,Commune,4,3
+RH-0283,Vote électronique vérifiable par tous,2030,"Chaque électeur peut vérifier que son vote a été compté, sans que personne ne sache pour qui il a voté.",Société & paix,Idée,Réussite,Commune,4,3
+RH-0284,Écoquartiers coopératifs,2031,"Des quartiers gérés par leurs habitants partagent énergie, jardins, outils et garde d'enfants.",Société & paix,Infrastructure,Réussite,Commune,2,5
+RH-0285,Diplomates assistés par IA,2033,Des négociateurs explorent des milliers de compromis possibles avant chaque sommet de paix.,Société & paix,Humain,Réussite,Commune,4,3
+RH-0286,Charte des droits neuronaux,2036,La pensée devient inviolable : aucune donnée cérébrale ne peut être lue sans consentement.,Société & paix,Institution,Réussite,Peu commune,4,5
+RH-0287,Légion robotique de secours,2037,Des robots d'intervention entrent dans les décombres et les incendies à la place des sauveteurs.,Société & paix,Armée,Réussite,Peu commune,6,3
+RH-0288,Traité de partage des ressources spatiales,2039,"Les richesses tirées de la Lune et des astéroïdes profitent à tous les pays, pas seulement aux puissances spatiales.",Société & paix,Institution,Réussite,Rare,6,6
+RH-0289,Arctique démilitarisé,2041,Le Grand Nord devient une zone de coopération scientifique interdite à toute arme.,Société & paix,Idée,Réussite,Épique,8,6
+RH-0290,Première décennie sans guerre entre États,2046,"Pour la première fois de l'histoire, dix années s'écoulent sans aucun conflit armé entre nations.",Société & paix,Idée,Réussite,Légendaire,10,8
+RH-0291,Hologrammes de concert en direct,2028,"Un concert joué dans une ville apparaît en relief, en direct, dans cent salles du monde.",Culture & sport,Machine,Réussite,Commune,4,3
+RH-0292,Ligue mondiale de robotique scolaire,2030,Des millions d'élèves construisent et programment des robots pour un championnat planétaire.,Culture & sport,Institution,Réussite,Commune,3,4
+RH-0293,Planétarium immersif itinérant,2031,Un dôme gonflable fait découvrir l'univers aux enfants des villages les plus reculés.,Culture & sport,Infrastructure,Réussite,Commune,2,5
+RH-0294,Ballet en apesanteur,2034,Des danseurs créent une chorégraphie impossible sur Terre à bord d'une station orbitale.,Culture & sport,Humain,Réussite,Commune,4,3
+RH-0295,Chants de baleines décodés,2036,Des chercheurs et des musiciens comprennent enfin la structure des chants de baleines.,Culture & sport,Vivant,Réussite,Commune,4,3
+RH-0296,Opéra co-écrit par humains et IA,2034,Une œuvre lyrique née d'un dialogue entre compositeurs et IA triomphe sur toutes les scènes.,Culture & sport,Idée,Réussite,Peu commune,5,4
+RH-0297,Musée sous-marin de la Méditerranée,2035,Des épaves et des cités englouties se visitent en sous-marin transparent.,Culture & sport,Infrastructure,Réussite,Peu commune,3,6
+RH-0298,Premier film tourné sur la Lune,2043,Un long-métrage entièrement tourné sur le sol lunaire bat tous les records d'audience.,Culture & sport,Idée,Réussite,Peu commune,5,4
+RH-0299,Archive de l'humanité gravée sur la Lune,2040,"Des disques de saphir conservent langues, arts et savoirs humains pour un million d'années.",Culture & sport,Infrastructure,Réussite,Rare,4,8
+RH-0300,Premiers jeux sportifs lunaires,2045,Des athlètes s'affrontent en gravité lunaire : sauts de six mètres et records d'un genre nouveau.,Culture & sport,Institution,Réussite,Épique,8,6
