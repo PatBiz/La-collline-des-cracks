@@ -1,0 +1,201 @@
+code,nom,annee,description,theme,nature,archetype,rarete,attaque,defense
+RH-0001,Pansement cicatrisant intelligent,2027,Un pansement qui libère des antibiotiques uniquement lorsqu'il détecte une infection. Les complications des plaies chroniques chutent de moitié.,Santé,Machine,Réussite,Commune,3,3
+RH-0002,Lunettes autoréglables à bas coût,2026,Des lunettes à verres liquides que chacun ajuste soi-même pour quelques euros. Des centaines de millions de personnes retrouvent une vue nette.,Santé,Machine,Réussite,Commune,2,4
+RH-0003,Test sanguin à domicile en dix minutes,2028,Une goutte de sang et un lecteur de poche suffisent à dépister trente maladies courantes.,Santé,Machine,Réussite,Commune,4,3
+RH-0004,Réseau de cliniques mobiles solaires,2037,Des conteneurs médicaux autonomes en énergie desservent les villages les plus isolés.,Santé,Infrastructure,Réussite,Commune,2,5
+RH-0005,Carnet de santé universel chiffré,2030,Chaque patient détient ses données médicales chiffrées et les partage d'un geste avec n'importe quel soignant.,Santé,Idée,Réussite,Commune,4,2
+RH-0006,Bloc opératoire téléguidé rural,2042,Des chirurgiens experts opèrent à distance dans des hôpitaux de campagne équipés de bras robotisés.,Santé,Infrastructure,Réussite,Commune,2,5
+RH-0007,Vaccin oral thermostable contre la rougeole,2031,Un vaccin en pastille qui se conserve sans réfrigérateur. La couverture vaccinale atteint les zones sans électricité.,Santé,Idée,Réussite,Commune,5,2
+RH-0008,Infirmiers volants du Sahel,2041,Un corps d'infirmiers acheminés par drones-taxis vers les villages coupés du monde pendant la saison des pluies.,Santé,Humain,Réussite,Commune,3,4
+RH-0009,Moustiques stériles anti-paludisme,2033,Des lâchers massifs de moustiques mâles stériles effondrent les populations vectrices du paludisme.,Santé,Vivant,Réussite,Commune,4,3
+RH-0010,Alliance hospitalière anti-sepsis,2034,Un réseau mondial d'hôpitaux partage un protocole commun qui divise par deux la mortalité due au sepsis.,Santé,Institution,Réussite,Commune,3,4
+RH-0011,Thérapie génique de la drépanocytose en une dose,2032,"Une injection unique corrige définitivement la drépanocytose, à un prix accessible aux pays les plus touchés.",Santé,Idée,Réussite,Peu commune,6,3
+RH-0012,Prothèse de main sensitive,2031,"Une main artificielle qui transmet au cerveau le toucher, la chaleur et la pression.",Santé,Machine,Réussite,Peu commune,4,5
+RH-0013,Bactériophages sur mesure,2033,Des virus tueurs de bactéries conçus en quarante-huit heures contre chaque infection résistante.,Santé,Vivant,Réussite,Peu commune,5,4
+RH-0014,Dépistage précoce d'Alzheimer par la voix,2035,Une analyse de quelques minutes de parole repère la maladie dix ans avant les premiers symptômes.,Santé,Idée,Réussite,Peu commune,5,3
+RH-0015,Banque mondiale d'organes bio-imprimés,2040,Une institution internationale stocke et distribue des organes imprimés compatibles avec chaque receveur.,Santé,Institution,Réussite,Peu commune,3,7
+RH-0016,Antibiotique de nouvelle classe Aurorine,2034,"Première famille d'antibiotiques inédite depuis des décennies, efficace contre toutes les bactéries multirésistantes connues.",Santé,Idée,Réussite,Rare,8,4
+RH-0017,Vaccin universel contre la grippe,2036,"Une seule vaccination protège à vie contre toutes les souches de grippe, y compris les futures pandémiques.",Santé,Idée,Réussite,Rare,7,5
+RH-0018,Rein bio-imprimé implantable,2039,"Un rein imprimé à partir des cellules du patient, greffé sans traitement anti-rejet.",Santé,Vivant,Réussite,Rare,6,7
+RH-0019,Vaccin thérapeutique contre le cancer du pancréas,2041,Un vaccin personnalisé apprend au système immunitaire à détruire l'un des cancers les plus redoutés.,Santé,Idée,Réussite,Épique,9,6
+RH-0020,Éradication du paludisme,2044,Plus aucun cas de paludisme n'est recensé sur la planète. Le fléau qui tuait un enfant chaque minute appartient au passé.,Santé,Idée,Réussite,Légendaire,10,8
+RH-0021,Combinaison spatiale souple,2028,"Une combinaison moulante à contre-pression mécanique, légère et réparable sur place.",Spatial,Machine,Réussite,Commune,2,5
+RH-0022,Remorqueur à débris orbitaux,2028,Un petit vaisseau capture les satellites morts et les désorbite pour qu'ils brûlent dans l'atmosphère.,Spatial,Machine,Réussite,Commune,5,2
+RH-0023,Constellation météo de nanosatellites,2026,Des centaines de satellites miniatures améliorent les prévisions de mousson et de cyclones.,Spatial,Machine,Réussite,Commune,3,3
+RH-0024,Moteur ionique imprimé en 3D,2029,"Un propulseur électrique fabriqué d'une seule pièce, dix fois moins cher que ses prédécesseurs.",Spatial,Machine,Réussite,Commune,4,3
+RH-0025,Consortium spatial équatorial,2030,Des pays proches de l'équateur mutualisent leurs bases de lancement et leurs ingénieurs.,Spatial,Institution,Réussite,Commune,3,4
+RH-0026,Culture de spiruline en orbite,2030,Des bioréacteurs à algues fournissent oxygène et protéines aux équipages en orbite.,Spatial,Vivant,Réussite,Commune,2,4
+RH-0027,Fusée réutilisable cent vols,2031,Un lanceur certifié pour cent missions sans révision majeure fait chuter le coût d'accès à l'espace.,Spatial,Machine,Réussite,Commune,3,4
+RH-0028,Médecins-astronautes d'Équinoxe,2032,Une équipe de médecins installée en orbite mène des centaines d'études sur le corps humain en apesanteur.,Spatial,Humain,Réussite,Commune,3,4
+RH-0029,Serre lunaire automatisée,2038,Une serre enterrée sous le régolithe produit les premiers légumes frais cultivés sur la Lune.,Spatial,Infrastructure,Réussite,Commune,2,5
+RH-0030,Radiotélescope de la face cachée,2043,Un radiotélescope déployé sur la face cachée de la Lune écoute l'univers à l'abri des parasites terrestres.,Spatial,Infrastructure,Réussite,Commune,3,4
+RH-0031,Station orbitale Équinoxe,2030,"Une station internationale modulaire qui accueille scientifiques, ingénieurs et étudiants du monde entier.",Spatial,Infrastructure,Réussite,Peu commune,3,6
+RH-0032,Déviation de l'astéroïde Kerys,2033,"Un impacteur modifie l'orbite d'un astéroïde menaçant, prouvant que la Terre peut se défendre.",Spatial,Machine,Réussite,Peu commune,7,3
+RH-0033,Portée de souris née en orbite,2034,Des souris naissent et grandissent normalement en gravité artificielle à bord d'Équinoxe.,Spatial,Vivant,Réussite,Peu commune,4,4
+RH-0034,Fonderie de régolithe,2037,"Une usine lunaire transforme la poussière du sol en briques, en métal et en oxygène.",Spatial,Machine,Réussite,Peu commune,5,5
+RH-0035,Sonde des geysers d'Encelade,2038,Une sonde traverse les panaches d'une lune glacée de Saturne et analyse son océan caché.,Spatial,Machine,Réussite,Peu commune,6,3
+RH-0036,Base lunaire permanente Selena,2033,"Première présence humaine continue sur la Lune, avec relève des équipages tous les six mois.",Spatial,Infrastructure,Réussite,Rare,4,8
+RH-0037,Propulsion nucléaire thermique,2036,Un moteur nucléaire divise par deux la durée du voyage vers Mars.,Spatial,Machine,Réussite,Rare,8,4
+RH-0038,Équipage de la mission Ares Orbitale,2039,Six astronautes de cinq continents placent un vaisseau en orbite martienne et reviennent sains et saufs.,Spatial,Humain,Réussite,Rare,7,5
+RH-0039,Usine d'oxygène martienne,2040,Une usine automatique pré-installée sur Mars produit l'oxygène et le carburant du futur retour.,Spatial,Infrastructure,Réussite,Épique,6,8
+RH-0040,Premiers pas humains sur Mars,2042,Un équipage international pose le pied sur Mars. L'humanité devient une espèce multiplanétaire.,Spatial,Humain,Réussite,Légendaire,10,8
+RH-0041,Batterie sodium-ion domestique,2027,"Une batterie sans lithium ni cobalt, à base de sel, stocke le solaire de chaque maison.",Énergie,Machine,Réussite,Commune,3,4
+RH-0042,Panneaux solaires pérovskite souples,2028,Des films photovoltaïques légers comme du papier se posent sur n'importe quelle surface.,Énergie,Machine,Réussite,Commune,4,3
+RH-0043,Coopérative villageoise d'énergie solaire,2028,Les habitants possèdent et gèrent ensemble leur mini-réseau solaire et réinvestissent les bénéfices.,Énergie,Institution,Réussite,Commune,3,4
+RH-0044,Éolienne cerf-volant,2029,"Une aile captive capte les vents d'altitude, plus forts et plus réguliers que ceux du sol.",Énergie,Machine,Réussite,Commune,4,2
+RH-0045,Techniciens solaires itinérants,2029,Des milliers de jeunes formés en six mois installent et réparent les panneaux de leur région.,Énergie,Humain,Réussite,Commune,4,3
+RH-0046,Tarif énergétique solidaire,2030,"Les premiers kilowattheures de chaque foyer deviennent gratuits, financés par la surconsommation.",Énergie,Idée,Réussite,Commune,4,2
+RH-0047,Géothermie urbaine profonde,2030,Des forages à cinq kilomètres chauffent des quartiers entiers sans émission.,Énergie,Infrastructure,Réussite,Commune,2,5
+RH-0048,Routes photovoltaïques,2042,Des chaussées solaires résistantes au trafic poids lourd alimentent l'éclairage et les bornes de recharge.,Énergie,Infrastructure,Réussite,Commune,2,5
+RH-0049,Hydroliennes de détroit,2037,"Des turbines sous-marines exploitent les courants de marée, prévisibles des années à l'avance.",Énergie,Infrastructure,Réussite,Commune,3,4
+RH-0050,Microbes producteurs d'hydrogène,2033,Des bactéries modifiées produisent de l'hydrogène à partir de déchets agricoles.,Énergie,Vivant,Réussite,Commune,4,3
+RH-0051,Batterie à état solide grand public,2031,Une batterie ininflammable qui se recharge en dix minutes et dure vingt ans.,Énergie,Machine,Réussite,Peu commune,5,4
+RH-0052,Stockage gravitaire en puits de mine,2032,D'anciennes mines stockent l'électricité en hissant et en descendant des masses de plusieurs milliers de tonnes.,Énergie,Infrastructure,Réussite,Peu commune,2,7
+RH-0053,Petit réacteur modulaire scellé,2033,"Un réacteur livré en camion, scellé pour trente ans, alimente une ville moyenne.",Énergie,Machine,Réussite,Peu commune,4,6
+RH-0054,Réseau électrique Sahara-Europe,2034,Des câbles haute tension sous la Méditerranée relient les centrales solaires du désert aux villes du Nord.,Énergie,Infrastructure,Réussite,Peu commune,3,7
+RH-0055,Photosynthèse artificielle industrielle,2035,"Des feuilles artificielles transforment soleil, eau et CO2 en carburant liquide.",Énergie,Idée,Réussite,Peu commune,6,3
+RH-0056,Agence mondiale de l'énergie partagée,2036,Une institution répartit les surplus d'électricité entre continents selon les fuseaux horaires.,Énergie,Institution,Réussite,Rare,5,7
+RH-0057,Centrale solaire orbitale pilote,2037,"Des panneaux en orbite transmettent leur énergie au sol par faisceau micro-ondes, jour et nuit.",Énergie,Infrastructure,Réussite,Rare,5,6
+RH-0058,Câble supraconducteur continental,2038,Une ligne sans aucune perte électrique traverse tout un continent.,Énergie,Infrastructure,Réussite,Rare,4,8
+RH-0059,Premier réacteur à fusion raccordé,2039,Un réacteur à fusion injecte pour la première fois de l'électricité dans le réseau public pendant un an.,Énergie,Infrastructure,Réussite,Épique,7,8
+RH-0060,Ère de l'énergie de fusion abondante,2045,"Des centaines de centrales à fusion fournissent une électricité propre, sûre et quasi illimitée à toute la planète.",Énergie,Idée,Réussite,Légendaire,10,9
+RH-0061,Traducteur vocal instantané hors ligne,2027,"Une oreillette traduit la conversation en temps réel dans deux cents langues, sans connexion.",IA & informatique,Machine,Réussite,Commune,4,3
+RH-0062,Assistant juridique gratuit,2028,Une IA explique ses droits à chaque citoyen et rédige ses courriers administratifs.,IA & informatique,Machine,Réussite,Commune,3,3
+RH-0063,Code source public des algorithmes d'État,2028,Tout algorithme utilisé par une administration doit être publié et auditable par tous.,IA & informatique,Idée,Réussite,Commune,4,3
+RH-0064,Puce neuromorphique basse consommation,2029,Une puce inspirée du cerveau exécute une IA avec l'énergie d'une ampoule.,IA & informatique,Machine,Réussite,Commune,4,3
+RH-0065,Détecteur universel de deepfakes,2029,Un outil ouvert repère les vidéos truquées avant qu'elles ne deviennent virales.,IA & informatique,Machine,Réussite,Commune,3,4
+RH-0066,Tuteur IA pour chaque élève,2030,Chaque enfant dispose d'un tuteur patient qui s'adapte à son rythme et à sa langue maternelle.,IA & informatique,Machine,Réussite,Commune,4,3
+RH-0067,Charte mondiale d'audit des IA,2030,Un organisme indépendant certifie la sécurité et l'équité des grands systèmes d'IA.,IA & informatique,Institution,Réussite,Commune,3,5
+RH-0068,Centre de données refroidi par la mer,2039,"Des serveurs immergés, refroidis naturellement, réchauffent en plus les piscines du littoral.",IA & informatique,Infrastructure,Réussite,Commune,2,5
+RH-0069,Internet satellitaire dans chaque école,2031,"Toutes les écoles du monde, même isolées, accèdent au haut débit.",IA & informatique,Infrastructure,Réussite,Commune,3,4
+RH-0070,Brigade de cyberdéfense citoyenne,2032,Des volontaires formés protègent hôpitaux et mairies contre les rançongiciels.,IA & informatique,Armée,Réussite,Commune,5,2
+RH-0071,Développeurs bénévoles du logiciel commun,2031,Une communauté mondiale maintient gratuitement les briques logicielles dont dépend toute l'infrastructure numérique.,IA & informatique,Humain,Réussite,Peu commune,5,4
+RH-0072,Cryptographie post-quantique universelle,2032,Tous les échanges numériques basculent vers un chiffrement résistant aux ordinateurs quantiques.,IA & informatique,Idée,Réussite,Peu commune,6,4
+RH-0073,IA de prévision des pannes,2033,"Une IA anticipe les défaillances des réseaux d'eau, d'électricité et de transport avant qu'elles surviennent.",IA & informatique,Machine,Réussite,Peu commune,4,4
+RH-0074,Ordinateur quantique tolérant aux fautes,2034,Premier calculateur quantique capable de corriger ses propres erreurs pendant des heures.,IA & informatique,Machine,Réussite,Peu commune,6,4
+RH-0075,Interface cerveau-machine pour paralysés,2035,"Un implant permet aux personnes paralysées d'écrire, de parler et de piloter un exosquelette par la pensée.",IA & informatique,Machine,Réussite,Peu commune,6,4
+RH-0076,IA découvreuse de médicaments,2033,Une IA conçoit des molécules thérapeutiques en quelques semaines au lieu de dix ans.,IA & informatique,Machine,Réussite,Rare,8,4
+RH-0077,Démonstration d'un problème du millénaire par IA,2038,"Une IA mathématicienne résout un problème réputé insoluble, vérifié ligne à ligne par des humains.",IA & informatique,Idée,Réussite,Rare,9,3
+RH-0078,Internet quantique intercontinental,2040,Un réseau de communication inviolable relie les continents par intrication quantique.,IA & informatique,Infrastructure,Réussite,Rare,5,8
+RH-0079,IA alignée certifiée,2039,Une méthode prouvée garantit qu'un système d'IA avancé respecte les objectifs fixés par l'humanité.,IA & informatique,Idée,Réussite,Épique,8,7
+RH-0080,Traduction universelle des 7 000 langues,2041,"Chaque langue parlée sur Terre, même la plus rare, peut être traduite instantanément vers toutes les autres.",IA & informatique,Machine,Réussite,Légendaire,9,8
+RH-0081,Béton bas carbone,2026,Un nouveau liant divise par trois les émissions du béton sans changer les habitudes des chantiers.,Climat & environnement,Idée,Réussite,Commune,4,3
+RH-0082,Barge de collecte des plastiques océaniques,2028,Des barges solaires filtrent les gyres océaniques et recyclent les plastiques récoltés.,Climat & environnement,Machine,Réussite,Commune,4,2
+RH-0083,Capteurs citoyens de qualité de l'air,2028,Un million de capteurs bon marché cartographient la pollution rue par rue.,Climat & environnement,Machine,Réussite,Commune,3,3
+RH-0084,Récifs coralliens imprimés en 3D,2028,Des structures en céramique imprimée offrent un nouvel abri aux coraux et aux poissons.,Climat & environnement,Infrastructure,Réussite,Commune,2,5
+RH-0085,Brigades de reboisement du Sahel,2029,Des unités organisées comme une armée plantent des millions d'arbres à chaque saison des pluies.,Climat & environnement,Armée,Réussite,Commune,5,2
+RH-0086,Toits végétalisés obligatoires,2029,"Tout nouveau toit plat doit être végétalisé ou solaire, rafraîchissant les villes de plusieurs degrés.",Climat & environnement,Idée,Réussite,Commune,4,3
+RH-0087,Interdiction mondiale du plastique jetable,2030,Un traité international bannit les plastiques à usage unique dans tous les pays signataires.,Climat & environnement,Institution,Réussite,Commune,4,3
+RH-0088,Rangers des mangroves,2030,Des gardiens issus des communautés côtières replantent et protègent les mangroves.,Climat & environnement,Humain,Réussite,Commune,3,4
+RH-0089,Abeilles résistantes au varroa,2038,Des colonies sélectionnées résistent naturellement au parasite qui décimait les ruches.,Climat & environnement,Vivant,Réussite,Commune,3,4
+RH-0090,Retour des grands herbivores dans la steppe,2045,Des troupeaux réintroduits restaurent les prairies et stockent du carbone dans les sols.,Climat & environnement,Vivant,Réussite,Commune,3,4
+RH-0091,Tribunal international de l'environnement,2032,Une juridiction peut désormais juger les crimes écologiques transfrontaliers.,Climat & environnement,Institution,Réussite,Peu commune,5,4
+RH-0092,Capture directe du CO2 à grande échelle,2033,Des usines aspirent le CO2 de l'air et le minéralisent durablement dans la roche.,Climat & environnement,Infrastructure,Réussite,Peu commune,4,5
+RH-0093,Coraux résistants à la chaleur,2034,Des coraux sélectionnés survivent aux vagues de chaleur marines et repeuplent les récifs.,Climat & environnement,Vivant,Réussite,Peu commune,3,6
+RH-0094,Ciment qui absorbe le carbone,2035,Un ciment qui capte plus de CO2 en durcissant qu'il n'en a émis lors de sa fabrication.,Climat & environnement,Idée,Réussite,Peu commune,5,4
+RH-0095,Ceinture verte sahélienne achevée,2036,Une bande forestière continue traverse le continent d'ouest en est et arrête l'avancée du désert.,Climat & environnement,Infrastructure,Réussite,Peu commune,3,7
+RH-0096,Accord de neutralité carbone contraignant,2035,Les grandes économies s'engagent sur des quotas d'émissions assortis de sanctions automatiques.,Climat & environnement,Institution,Réussite,Rare,6,6
+RH-0097,Phytoplancton renforcé,2037,"La restauration des nutriments océaniques relance le phytoplancton, premier puits de carbone de la planète.",Climat & environnement,Vivant,Réussite,Rare,7,4
+RH-0098,Barrières sous-marines anti-fonte,2038,Des rideaux ancrés au fond de la mer bloquent l'eau chaude qui rongeait les glaciers polaires.,Climat & environnement,Infrastructure,Réussite,Rare,4,8
+RH-0099,Fin de la déforestation tropicale,2039,Plus aucune forêt tropicale n'est rasée : les pays forestiers sont rémunérés pour les préserver.,Climat & environnement,Institution,Réussite,Épique,8,7
+RH-0100,Inversion de la courbe du CO2 atmosphérique,2043,"Pour la première fois depuis l'ère industrielle, la concentration de CO2 dans l'air baisse année après année.",Climat & environnement,Idée,Réussite,Légendaire,9,9
+RH-0101,Vélo-cargo électrique partagé,2026,Des vélos-cargos en libre-service remplacent la camionnette pour les livraisons de quartier.,Transport,Machine,Réussite,Commune,3,3
+RH-0102,Zones urbaines sans voiture,2027,"Les centres-villes se rendent aux piétons, aux vélos et aux transports publics.",Transport,Idée,Réussite,Commune,4,3
+RH-0103,Bus autonome rural,2028,"Des navettes sans chauffeur relient chaque hameau au bourg le plus proche, à la demande.",Transport,Machine,Réussite,Commune,3,3
+RH-0104,Cargo à voile rigide,2028,Des ailes rigides automatisées réduisent de moitié la consommation des navires marchands.,Transport,Machine,Réussite,Commune,4,3
+RH-0105,Ferry électrique de passagers,2029,Des ferries à batteries assurent les traversées côtières en silence et sans fumée.,Transport,Machine,Réussite,Commune,3,4
+RH-0106,Mécaniciens du rétrofit électrique,2029,Des garages de quartier convertissent les vieilles voitures thermiques en voitures électriques.,Transport,Humain,Réussite,Commune,3,4
+RH-0107,Gare multimodale à énergie positive,2030,"Une gare qui produit plus d'énergie qu'elle n'en consomme et relie train, bus, vélo et navette.",Transport,Infrastructure,Réussite,Commune,2,5
+RH-0108,Autorité unique des transports régionaux,2030,Un seul billet et une seule application pour tous les transports d'une région.,Transport,Institution,Réussite,Commune,3,4
+RH-0109,Pistes cyclables continentales,2043,Un réseau cyclable sécurisé relie les capitales d'un continent sur des milliers de kilomètres.,Transport,Infrastructure,Réussite,Commune,2,5
+RH-0110,Pneus sans air recyclables,2037,"Des pneus increvables, entièrement recyclables, qui ne rejettent presque plus de microparticules.",Transport,Machine,Réussite,Commune,3,4
+RH-0111,Camion à hydrogène longue distance,2032,Des poids lourds parcourent mille kilomètres sans émission et refont le plein en quinze minutes.,Transport,Machine,Réussite,Peu commune,4,5
+RH-0112,Avion électrique régional,2033,Des avions de cinquante places relient les villes moyennes sans kérosène.,Transport,Machine,Réussite,Peu commune,6,3
+RH-0113,Train de nuit transcontinental,2034,Des lignes de nuit confortables remplacent les vols court et moyen-courriers.,Transport,Infrastructure,Réussite,Peu commune,4,5
+RH-0114,Contrôle aérien par IA,2034,Une IA optimise les trajectoires aériennes et supprime attentes et détours.,Transport,Idée,Réussite,Peu commune,5,4
+RH-0115,Taxi volant urbain certifié,2035,Des aéronefs électriques à décollage vertical transportent patients et passagers au-dessus des embouteillages.,Transport,Machine,Réussite,Peu commune,6,3
+RH-0116,Biokérosène d'algues,2036,Des micro-algues cultivées en bassins produisent un carburant d'aviation sans émission nette.,Transport,Vivant,Réussite,Rare,6,5
+RH-0117,Ligne à sustentation sous vide,2038,Des capsules lévitent dans un tube sous vide et relient deux capitales en moins d'une heure.,Transport,Infrastructure,Réussite,Rare,6,6
+RH-0118,Objectif zéro mort routier atteint,2040,Une année entière sans aucun mort sur les routes de tout un continent.,Transport,Idée,Réussite,Rare,7,5
+RH-0119,Long-courrier à hydrogène,2041,Un avion de trois cents places traverse l'océan sans émettre de CO2.,Transport,Machine,Réussite,Épique,9,5
+RH-0120,Fret maritime mondial décarboné,2044,Les ports et les navires de la planète passent entièrement aux carburants propres.,Transport,Infrastructure,Réussite,Épique,6,9
+RH-0121,Application anti-gaspillage alimentaire,2026,Les invendus des commerces sont redistribués en temps réel aux habitants et aux associations.,Alimentation & agriculture,Machine,Réussite,Commune,3,3
+RH-0122,Ferme verticale de quartier,2027,"Des tours agricoles produisent salades et herbes à deux pas des consommateurs, avec dix fois moins d'eau.",Alimentation & agriculture,Infrastructure,Réussite,Commune,2,5
+RH-0123,Riz tolérant au sel,2028,Une variété de riz pousse dans les deltas envahis par l'eau de mer.,Alimentation & agriculture,Vivant,Réussite,Commune,3,4
+RH-0124,Banques de semences villageoises,2028,Chaque village conserve et échange ses semences traditionnelles adaptées au climat local.,Alimentation & agriculture,Institution,Réussite,Commune,2,5
+RH-0125,Insectes d'élevage pour le bétail,2029,Des larves nourries de déchets remplacent le soja importé dans l'alimentation animale.,Alimentation & agriculture,Vivant,Réussite,Commune,4,3
+RH-0126,Robot désherbeur solaire,2029,"Un petit robot reconnaît et arrache les mauvaises herbes, rendant les herbicides inutiles.",Alimentation & agriculture,Machine,Réussite,Commune,4,3
+RH-0127,Agronomes de terrain itinérants,2030,Des conseillers agricoles parcourent les campagnes pour diffuser gratuitement les meilleures pratiques.,Alimentation & agriculture,Humain,Réussite,Commune,3,4
+RH-0128,Irrigation goutte-à-goutte connectée,2030,Des capteurs de sol délivrent à chaque plante l'eau exacte dont elle a besoin.,Alimentation & agriculture,Machine,Réussite,Commune,3,4
+RH-0129,Cantines scolaires cent pour cent locales,2031,Chaque enfant mange un repas frais produit à moins de cent kilomètres de son école.,Alimentation & agriculture,Idée,Réussite,Commune,4,3
+RH-0130,Silos réfrigérés solaires,2039,Des chambres froides solaires sauvent les récoltes qui pourrissaient faute de stockage.,Alimentation & agriculture,Infrastructure,Réussite,Commune,2,5
+RH-0131,Lait de précision sans vache,2032,"Des levures produisent les protéines du lait, identiques à l'originale, sans élevage.",Alimentation & agriculture,Vivant,Réussite,Peu commune,5,4
+RH-0132,Agriculture de conservation généralisée,2033,La moitié des terres cultivées abandonnent le labour et retrouvent des sols vivants.,Alimentation & agriculture,Idée,Réussite,Peu commune,5,4
+RH-0133,Viande cultivée au prix du marché,2034,La viande de culture cellulaire devient aussi bon marché que la viande d'élevage.,Alimentation & agriculture,Vivant,Réussite,Peu commune,6,3
+RH-0134,Bourse alimentaire anti-pénurie,2042,Un mécanisme international plafonne les flambées de prix des céréales en temps de crise.,Alimentation & agriculture,Institution,Réussite,Peu commune,3,6
+RH-0135,Blé fixateur d'azote,2036,Un blé qui fabrique lui-même son engrais grâce à des bactéries associées à ses racines.,Alimentation & agriculture,Vivant,Réussite,Peu commune,5,5
+RH-0136,Réserve alimentaire mondiale d'urgence,2037,Des stocks répartis sur tous les continents peuvent nourrir cent millions de personnes pendant un an.,Alimentation & agriculture,Institution,Réussite,Rare,4,8
+RH-0137,Photosynthèse améliorée des cultures,2038,Des plantes à la photosynthèse optimisée produisent quarante pour cent de grain en plus.,Alimentation & agriculture,Idée,Réussite,Rare,8,4
+RH-0138,Retour de la morue de l'Atlantique Nord,2039,"Après des décennies de quotas stricts, les stocks de morue retrouvent leur abondance historique.",Alimentation & agriculture,Vivant,Réussite,Rare,5,7
+RH-0139,Céréales vivaces à haut rendement,2040,Des céréales qui repoussent chaque année sans semis protègent les sols et réduisent le travail agricole.,Alimentation & agriculture,Vivant,Réussite,Épique,7,7
+RH-0140,Dernière famine déclarée éteinte,2045,Les organismes humanitaires annoncent qu'aucune famine n'existe plus nulle part sur Terre.,Alimentation & agriculture,Institution,Réussite,Épique,8,8
+RH-0141,Science ouverte obligatoire,2026,"Toute recherche financée par l'argent public est publiée en accès libre, avec ses données.",Science fondamentale,Institution,Réussite,Commune,3,4
+RH-0142,Carte complète du cerveau de la souris,2028,Chaque neurone et chaque connexion d'un cerveau de mammifère sont cartographiés.,Science fondamentale,Idée,Réussite,Commune,4,3
+RH-0143,Horloge nucléaire au thorium,2029,Une horloge mille fois plus précise que les horloges atomiques sonde les constantes de la physique.,Science fondamentale,Machine,Réussite,Commune,4,3
+RH-0144,Chercheurs citoyens chasseurs d'exoplanètes,2029,Des amateurs analysant les données des télescopes découvrent des milliers de nouveaux mondes.,Science fondamentale,Humain,Réussite,Commune,4,3
+RH-0145,Atlas cellulaire humain complet,2030,Tous les types de cellules du corps humain sont identifiés et décrits.,Science fondamentale,Idée,Réussite,Commune,4,3
+RH-0146,Observatoire de neutrinos sous-marin,2030,Un kilomètre cube d'océan instrumenté traque les particules venues des confins de l'univers.,Science fondamentale,Infrastructure,Réussite,Commune,2,5
+RH-0147,Microscope atomique portable,2037,Un microscope de la taille d'une valise montre les atomes un par un.,Science fondamentale,Machine,Réussite,Commune,4,3
+RH-0148,Matériau topologique à température ambiante,2031,"Un matériau conduit le courant sans échauffement sur ses bords, ouvrant la voie à une nouvelle électronique.",Science fondamentale,Idée,Réussite,Commune,4,3
+RH-0149,Bactérie à génome entièrement synthétique,2032,Une cellule vivante fonctionne avec un génome écrit de A à Z par des chercheurs.,Science fondamentale,Vivant,Réussite,Commune,4,3
+RH-0150,Synthèse de l'élément 120,2040,Un nouvel élément superlourd complète la huitième ligne du tableau périodique.,Science fondamentale,Idée,Réussite,Commune,5,2
+RH-0151,Consortium mondial des grands instruments,2032,"Les nations partagent télescopes, accélérateurs et supercalculateurs sous une gouvernance commune.",Science fondamentale,Institution,Réussite,Peu commune,3,6
+RH-0152,Séquençage de cent mille espèces,2033,Le génome de cent mille espèces animales et végétales est déchiffré et rendu public.,Science fondamentale,Vivant,Réussite,Peu commune,4,5
+RH-0153,Mesure de la masse des neutrinos,2034,La masse de la particule la plus insaisissable est enfin mesurée.,Science fondamentale,Idée,Réussite,Peu commune,6,3
+RH-0154,Accélérateur plasma de table,2035,Un accélérateur de particules tient sur une paillasse et remplace des installations de plusieurs kilomètres.,Science fondamentale,Machine,Réussite,Peu commune,6,3
+RH-0155,Image directe d'une exoplanète tellurique,2036,Un télescope géant photographie une planète rocheuse en orbite autour d'une autre étoile.,Science fondamentale,Idée,Réussite,Peu commune,5,4
+RH-0156,Supraconducteur à température ambiante,2036,Un matériau conduit l'électricité sans aucune perte à température et pression ordinaires.,Science fondamentale,Idée,Réussite,Rare,8,4
+RH-0157,Détection directe de la matière noire,2038,Un détecteur souterrain identifie enfin la nature de la matière invisible qui structure l'univers.,Science fondamentale,Idée,Réussite,Rare,9,3
+RH-0158,Origine de la vie recréée en laboratoire,2039,Des molécules simples s'assemblent spontanément en cellules primitives capables de se reproduire.,Science fondamentale,Vivant,Réussite,Rare,7,5
+RH-0159,Biosignature confirmée sur une exoplanète,2041,L'atmosphère d'un monde lointain porte la signature chimique indiscutable d'une activité biologique.,Science fondamentale,Idée,Réussite,Épique,10,5
+RH-0160,Gravité quantique vérifiée,2046,Une expérience confirme la théorie qui réconcilie enfin relativité générale et mécanique quantique.,Science fondamentale,Idée,Réussite,Légendaire,10,7
+RH-0161,Budget participatif généralisé,2026,"Dans chaque commune, les habitants décident directement d'une part du budget public.",Société & paix,Idée,Réussite,Commune,4,3
+RH-0162,Revenu de base national expérimental,2028,Un pays entier verse un revenu sans condition à tous ses habitants et mesure ses effets.,Société & paix,Idée,Réussite,Commune,4,3
+RH-0163,Rats démineurs de nouvelle génération,2028,Des rats dressés détectent les mines dix fois plus vite que les équipes humaines.,Société & paix,Vivant,Réussite,Commune,4,3
+RH-0164,Médiateurs de paix communautaires,2029,Des habitants formés à la médiation apaisent les conflits locaux avant qu'ils ne dégénèrent.,Société & paix,Humain,Réussite,Commune,3,4
+RH-0165,Logement d'urgence imprimé en 3D,2029,Une maison solide imprimée en vingt-quatre heures pour chaque famille sinistrée.,Société & paix,Infrastructure,Réussite,Commune,2,5
+RH-0166,Casques blancs humanitaires,2030,Un corps d'intervention non armé se déploie en quarante-huit heures sur toute catastrophe.,Société & paix,Armée,Réussite,Commune,5,2
+RH-0167,Identité numérique pour les apatrides,2030,Un registre international donne une identité légale aux personnes privées de nationalité.,Société & paix,Institution,Réussite,Commune,3,4
+RH-0168,Bibliothèques de quartier ouvertes jour et nuit,2046,Des lieux de savoir et de rencontre ouverts en permanence dans chaque quartier.,Société & paix,Infrastructure,Réussite,Commune,2,5
+RH-0169,Alphabétisation des adultes par téléphone,2031,Une méthode audio sur téléphone simple apprend à lire à des millions d'adultes.,Société & paix,Idée,Réussite,Commune,5,2
+RH-0170,Médiation en ligne gratuite des litiges,2041,Les petits conflits du quotidien se règlent en quelques jours sans tribunal ni avocat.,Société & paix,Institution,Réussite,Commune,3,4
+RH-0171,Commission vérité et réconciliation numérique,2033,Une plateforme recueille les témoignages des victimes d'un conflit et prépare la réconciliation.,Société & paix,Institution,Réussite,Peu commune,4,5
+RH-0172,Parité salariale vérifiée par la loi,2034,Chaque entreprise publie ses salaires ; les écarts injustifiés entre femmes et hommes disparaissent.,Société & paix,Idée,Réussite,Peu commune,5,4
+RH-0173,Armée internationale de déminage,2034,Une force multinationale nettoie les anciens champs de bataille et rend les terres aux paysans.,Société & paix,Armée,Réussite,Peu commune,6,3
+RH-0174,Fin du travail des enfants dans les mines,2035,Plus aucun enfant ne travaille dans une mine grâce à la traçabilité obligatoire des minerais.,Société & paix,Idée,Réussite,Peu commune,5,4
+RH-0175,Villes refuges climatiques,2043,Des villes conçues pour accueillir dignement les déplacés climatiques.,Société & paix,Infrastructure,Réussite,Peu commune,3,7
+RH-0176,Traité d'interdiction des armes autonomes,2035,Les États renoncent aux armes capables de tuer sans décision humaine.,Société & paix,Institution,Réussite,Rare,6,6
+RH-0177,Fin de l'apatridie,2038,Chaque être humain dispose désormais d'une nationalité et des droits qui l'accompagnent.,Société & paix,Institution,Réussite,Rare,5,7
+RH-0178,Hémisphère sud dénucléarisé,2040,"Plus aucune arme nucléaire n'existe au sud de l'équateur, vérification à l'appui.",Société & paix,Idée,Réussite,Rare,8,4
+RH-0179,Force de paix mondiale permanente,2039,Une force internationale permanente s'interpose dans les conflits dès les premiers jours.,Société & paix,Armée,Réussite,Épique,9,6
+RH-0180,Extrême pauvreté éliminée,2044,Plus personne au monde ne vit sous le seuil d'extrême pauvreté.,Société & paix,Idée,Réussite,Épique,9,7
+RH-0181,Musées en réalité virtuelle gratuits,2026,Les collections des grands musées se visitent gratuitement en réalité virtuelle depuis n'importe où.,Culture & sport,Infrastructure,Réussite,Commune,3,4
+RH-0182,Archive orale des langues menacées,2028,"Des milliers de locuteurs enregistrent contes, chants et vocabulaires de langues en voie de disparition.",Culture & sport,Idée,Réussite,Commune,4,3
+RH-0183,Sport adapté en exosquelette,2029,Des exosquelettes légers permettent aux personnes paralysées de pratiquer la course et la randonnée.,Culture & sport,Machine,Réussite,Commune,4,3
+RH-0184,Stade à énergie positive,2039,Un stade couvert de panneaux solaires alimente tout le quartier en dehors des matchs.,Culture & sport,Infrastructure,Réussite,Commune,2,5
+RH-0185,Festival mondial des cultures autochtones,2030,Un festival itinérant célèbre chaque année les arts et savoirs des peuples autochtones.,Culture & sport,Institution,Réussite,Commune,3,4
+RH-0186,Conservatoires de musique gratuits,2030,Chaque enfant peut apprendre un instrument gratuitement près de chez lui.,Culture & sport,Institution,Réussite,Commune,3,4
+RH-0187,Sous-titrage automatique en langue des signes,2031,Un avatar traduit en langue des signes tout programme télévisé ou vidéo en direct.,Culture & sport,Machine,Réussite,Commune,4,3
+RH-0188,Forêt-musée des essences anciennes,2044,Une forêt conservatoire fait revivre des arbres disparus des paysages depuis des siècles.,Culture & sport,Vivant,Réussite,Commune,2,5
+RH-0189,Restauration de fresques par micro-robots,2042,Des robots minuscules nettoient et consolident les peintures murales millimètre par millimètre.,Culture & sport,Machine,Réussite,Commune,3,4
+RH-0190,Équipe mixte valides-handisport,2033,Une équipe mêlant athlètes valides et handisport remporte un grand championnat international.,Culture & sport,Humain,Réussite,Commune,4,3
+RH-0191,Bibliothèque universelle numérique libre,2033,Tous les livres du domaine public et des millions d'œuvres récentes sont accessibles gratuitement.,Culture & sport,Infrastructure,Réussite,Peu commune,3,7
+RH-0192,Déchiffrement d'une écriture antique perdue,2034,Une écriture restée muette depuis trois millénaires livre enfin ses secrets.,Culture & sport,Idée,Réussite,Peu commune,6,3
+RH-0193,Orchestre mondial synchrone en ligne,2040,Mille musiciens de cent pays jouent ensemble en direct sans aucun décalage.,Culture & sport,Humain,Réussite,Peu commune,5,4
+RH-0194,Jeux mondiaux neutres en carbone,2046,Une grande compétition multisport se tient sans aucune émission nette de CO2.,Culture & sport,Institution,Réussite,Peu commune,4,5
+RH-0195,Cité antique reconstituée en réalité augmentée,2045,"Les visiteurs voient une cité antique se relever autour d'eux, rue par rue.",Culture & sport,Infrastructure,Réussite,Peu commune,4,5
+RH-0196,Restitution des œuvres d'art spoliées,2036,Des milliers d'objets culturels retournent dans leurs pays et communautés d'origine.,Culture & sport,Institution,Réussite,Rare,5,7
+RH-0197,Marathon couru sous 1 h 55,2038,"Un coureur franchit une barrière jugée impossible, en compétition officielle.",Culture & sport,Humain,Réussite,Rare,8,4
+RH-0198,Mille langues menacées revitalisées,2040,"Grâce aux archives et aux écoles immersives, mille langues en déclin retrouvent de jeunes locuteurs.",Culture & sport,Idée,Réussite,Rare,7,6
+RH-0199,Premier concert sur la Lune,2041,Des musiciens jouent en direct depuis la base lunaire devant deux milliards de spectateurs.,Culture & sport,Humain,Réussite,Épique,9,5
+RH-0200,Championnat mondial mixte de football,2043,Des équipes mixtes de football disputent le premier championnat mondial devant des stades combles.,Culture & sport,Institution,Réussite,Épique,7,7
