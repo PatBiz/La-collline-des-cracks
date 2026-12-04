@@ -1,0 +1,23 @@
+@if (auth.user(); as user) {
+  <button
+    type="button"
+    class="trigger"
+    aria-haspopup="menu"
+    [attr.aria-expanded]="open()"
+    (click)="open.set(!open())"
+  >
+    <span class="avatar" aria-hidden="true">{{ initial() }}</span>
+    <span class="pseudo">{{ user.pseudo }}</span>
+    <span class="caret" aria-hidden="true">▾</span>
+  </button>
+
+  @if (open()) {
+    <div class="dropdown" role="menu">
+      <p class="who">Connecté en tant que <strong>{{ user.pseudo }}</strong></p>
+      <a role="menuitem" routerLink="/profil" (click)="open.set(false)">Mon profil &amp; mes amis</a>
+      <a role="menuitem" routerLink="/collection" (click)="open.set(false)">Ma collection</a>
+      <a role="menuitem" routerLink="/echanges" (click)="open.set(false)">Mes échanges</a>
+      <button type="button" role="menuitem" class="logout" (click)="logout()">Se déconnecter</button>
+    </div>
+  }
+}

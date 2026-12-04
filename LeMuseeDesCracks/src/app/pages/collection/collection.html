@@ -1,0 +1,64 @@
+<main class="screen">
+  <header class="top-bar">
+    <a appGoldButton variant="ghost" routerLink="/casino">
+      <span aria-hidden="true">←</span> Menu
+    </a>
+
+    <div class="top-actions">
+      <div class="chip">
+        <span class="chip-label">Cartes</span>
+        <span class="chip-value">{{ collection.total() }}</span>
+      </div>
+      <app-profile-menu />
+    </div>
+  </header>
+
+  <section class="panel">
+    <header class="panel-header">
+      <h1>Ma <span class="gold-text">Collection</span></h1>
+      @if (catalog.status() === 'ready') {
+        <p>{{ collection.entries().length }} cartes différentes sur {{ catalog.cards().length }}</p>
+      } @else {
+        <p>Toutes les cartes que vous avez invoquées</p>
+      }
+    </header>
+
+    @if (collection.status() === 'error') {
+      <p class="warning">Impossible de charger votre collection (serveur injoignable). Réessayez dans un instant.</p>
+    } @else if (catalog.status() === 'error') {
+      <p class="warning">Le catalogue des cartes est indisponible : les cartes sont affichées face cachée.</p>
+    }
+
+    @if (collection.status() === 'loading' && collection.entries().length === 0) {
+      <p class="loading">Chargement de votre collection…</p>
+    } @else if (collection.status() === 'ready' && collection.entries().length === 0) {
+      <div class="empty">
+        <p>Vous n’avez encore aucune carte.</p>
+        <a appGoldButton routerLink="/casino/invocation">Faire une invocation</a>
+      </div>
+
+      <ul class="grid" aria-hidden="true">
+        @for (slot of emptySlots; track slot) {
+          <li class="card-slot"><span>?</span></li>
+        }
+      </ul>
+    } @else if (collection.entries().length > 0) {
+      <ul class="counts">
+        @for (entry of counts(); track entry.rarity) {
+          <li [style.--rarity]="rarities[entry.rarity].color">
+            <span class="dot" aria-hidden="true"></span>
+            {{ rarities[entry.rarity].label }} <strong>{{ entry.count }}</strong>
+          </li>
+        }
+      </ul>
+
+      <ul class="grid">
+        @for (item of items(); track item.code) {
+          <li>
+            <app-card-tile [card]="item.card" [rarity]="item.rarity" [copies]="item.copies" />
+          </li>
+        }
+      </ul>
+    }
+  </section>
+</main>

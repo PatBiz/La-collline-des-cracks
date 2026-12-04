@@ -1,0 +1,125 @@
+:host {
+  display: block;
+}
+
+// Trading-card proportions (63 × 88 mm)
+.card {
+  position: relative;
+  aspect-ratio: 63 / 88;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.7rem;
+  border-radius: 12px;
+  border: 2px solid var(--rarity);
+  background:
+    radial-gradient(ellipse 120% 60% at 50% 0%, color-mix(in srgb, var(--rarity) 30%, transparent), transparent 70%),
+    linear-gradient(180deg, var(--surface-light), var(--ink));
+  box-shadow: 0 10px 30px -18px var(--rarity);
+  color: var(--text);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px -16px var(--rarity);
+  }
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.rarity { color: var(--rarity); }
+.code { color: var(--text-muted); font-variant-numeric: tabular-nums; }
+
+.name {
+  margin: 0.15rem 0 0;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  line-height: 1.15;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.meta {
+  margin: 0;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.tags {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+
+  span {
+    padding: 0.05rem 0.45rem;
+    border-radius: 999px;
+    font-size: 0.62rem;
+    border: 1px solid color-mix(in srgb, var(--rarity) 45%, transparent);
+    color: color-mix(in srgb, var(--rarity) 70%, var(--text));
+  }
+}
+
+.description {
+  flex: 1;
+  margin: 0.2rem 0 0;
+  font-size: 0.68rem;
+  line-height: 1.35;
+  color: var(--text-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--border-soft);
+}
+
+.stat {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.95rem;
+  font-variant-numeric: tabular-nums;
+
+  span { color: var(--rarity); }
+}
+
+.back {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.35);
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: color-mix(in srgb, var(--rarity) 60%, transparent);
+}
+
+.copies {
+  position: absolute;
+  bottom: 2.6rem;
+  right: 0.6rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: var(--rarity);
+  color: var(--ink);
+  font-size: 0.75rem;
+  font-weight: 700;
+}

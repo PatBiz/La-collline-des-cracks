@@ -1,0 +1,86 @@
+:host {
+  display: block;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+
+  p {
+    margin: 0;
+    color: var(--text-muted);
+  }
+}
+
+.counts {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+
+  li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.35rem 0.8rem;
+    border-radius: 999px;
+    background: var(--surface-light);
+    border: 1px solid var(--border-strong);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+
+  strong { color: var(--text); }
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--rarity);
+}
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 1rem;
+}
+
+// Trading-card proportions (63 × 88 mm)
+.card-slot {
+  aspect-ratio: 63 / 88;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: var(--surface-light);
+  border: 1px dashed var(--border-strong);
+  color: var(--border-strong);
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.warning {
+  margin: 0 0 1.5rem;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, #e0604f 50%, transparent);
+  background: color-mix(in srgb, #e0604f 10%, transparent);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.loading {
+  margin: 2rem 0;
+  text-align: center;
+  color: var(--text-muted);
+}

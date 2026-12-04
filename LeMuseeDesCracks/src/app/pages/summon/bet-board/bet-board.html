@@ -1,0 +1,80 @@
+<fieldset class="group" [disabled]="roulette.spinning()">
+  <legend>Couleur</legend>
+  <div class="colors">
+    @for (c of colors; track c.color) {
+      <button
+        type="button"
+        class="color-bet {{ c.color }}"
+        [class.selected]="isSelected(colorBet(c.color))"
+        [attr.aria-pressed]="isSelected(colorBet(c.color))"
+        (click)="summon.choose(colorBet(c.color))"
+      >
+        <span class="name">{{ c.label }}</span>
+        <span class="reward" [style.color]="reward(colorBet(c.color)).color">
+          {{ reward(colorBet(c.color)).label }}
+        </span>
+      </button>
+    }
+  </div>
+</fieldset>
+
+<fieldset class="group" [disabled]="roulette.spinning()">
+  <legend>
+    Numéro <span class="legend-reward" [style.color]="rarities.epic.color">→ {{ rarities.epic.label }}</span>
+  </legend>
+  <div class="table">
+    <button
+      type="button"
+      class="num green zero"
+      [class.selected]="isSelected(numberBet(0))"
+      [attr.aria-pressed]="isSelected(numberBet(0))"
+      (click)="summon.choose(numberBet(0))"
+    >0</button>
+    @for (n of tableNumbers; track n) {
+      <button
+        type="button"
+        class="num {{ colorOf(n) }}"
+        [class.selected]="isSelected(numberBet(n))"
+        [attr.aria-pressed]="isSelected(numberBet(n))"
+        (click)="summon.choose(numberBet(n))"
+      >{{ n }}</button>
+    }
+  </div>
+</fieldset>
+
+<fieldset class="group" [disabled]="roulette.spinning()">
+  <legend>Tickets misés</legend>
+  <div class="stake">
+    <button type="button" class="step" aria-label="Un ticket de moins" [disabled]="stake() <= 1" (click)="changeStake(-1)">−</button>
+    <input
+      type="number"
+      min="1"
+      [max]="maxStake()"
+      [value]="stake()"
+      aria-label="Nombre de tickets misés"
+      (change)="onStakeInput($event)"
+    />
+    <button type="button" class="step" aria-label="Un ticket de plus" [disabled]="stake() >= maxStake()" (click)="changeStake(1)">+</button>
+    <button type="button" class="max" [disabled]="stake() >= maxStake()" (click)="summon.setStake(maxStake())">Max</button>
+  </div>
+  <p class="stake-hint">1 ticket = 1 carte, toutes de la même rareté</p>
+</fieldset>
+
+<div class="summary">
+  @if (summon.bet(); as bet) {
+    <div class="line">
+      <span>Mise</span>
+      <strong>{{ betLabel(bet) }}</strong>
+    </div>
+    <div class="line">
+      <span>Si gagné</span>
+      <strong [style.color]="reward(bet).color">{{ stake() }} × Carte {{ reward(bet).label }}</strong>
+    </div>
+    <div class="line">
+      <span>Si perdu</span>
+      <strong [style.color]="rarities.common.color">{{ stake() }} × Carte {{ rarities.common.label }}</strong>
+    </div>
+  } @else {
+    <p>Choisissez une couleur ou un numéro.</p>
+  }
+</div>

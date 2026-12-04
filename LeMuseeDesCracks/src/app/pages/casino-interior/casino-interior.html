@@ -1,0 +1,38 @@
+<main class="screen">
+  <header class="top-bar">
+    <a appGoldButton variant="ghost" routerLink="/">
+      <span aria-hidden="true">←</span> Back
+    </a>
+
+    <div class="top-actions">
+      <app-ticket-chip />
+      <app-profile-menu />
+    </div>
+  </header>
+
+  <section class="panel">
+    <header class="panel-header">
+      <h1>Le <span class="gold-text">Casino</span></h1>
+      <p>Invoquez des cartes, complétez votre collection</p>
+    </header>
+
+    <div class="casino-hub">
+      <!-- Small clickable preview of the summon wheel -->
+      <a
+        class="wheel-preview"
+        routerLink="/casino/invocation"
+        style="--tint: var(--gold)"
+        [attr.aria-label]="'Ouvrir l’invocation, ' + tickets.count() + ' tickets disponibles'"
+      >
+        <app-roulette />
+        <span class="wheel-caption">
+          <span class="banner-name">{{ tickets.count() }} ticket{{ tickets.count() > 1 ? 's' : '' }}</span>
+          <span class="hint">Cliquer pour invoquer</span>
+        </span>
+      </a>
+
+      <!-- Main menu: collection, and later exchange / battle -->
+      <app-hub-menu />
+    </div>
+  </section>
+</main>

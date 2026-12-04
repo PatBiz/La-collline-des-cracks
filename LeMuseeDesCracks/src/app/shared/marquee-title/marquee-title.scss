@@ -1,0 +1,68 @@
+:host {
+  display: block;
+}
+
+.marquee {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 1.4rem 3rem 1.6rem;
+  text-align: center;
+  text-transform: uppercase;
+  background: var(--steel-surface);
+  border: 2px solid var(--steel-mid);
+  border-radius: 6px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.4),
+    0 0 0 4px rgba(20, 22, 26, 0.6),
+    0 18px 40px rgba(0, 0, 0, 0.55);
+
+  // blue LED edge strip, like the casino canopy
+  &::after {
+    content: "";
+    position: absolute;
+    left: 6%;
+    right: 6%;
+    bottom: -4px;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--led-blue);
+    box-shadow: 0 0 6px var(--led-blue), 0 0 18px rgba(127, 196, 255, 0.7);
+  }
+}
+
+.marquee-top {
+  font-family: var(--font-deco);
+  font-weight: 700;
+  font-size: clamp(1rem, 2.4vw, 1.5rem);
+  letter-spacing: 0.6em;
+  margin-right: -0.6em;
+  color: var(--steel-light);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.3), 0 -1px 0 rgba(0, 0, 0, 0.6);
+}
+
+.marquee-neon {
+  font-family: var(--font-neon);
+  font-weight: 700;
+  font-size: clamp(2.4rem, 7vw, 4.5rem);
+  line-height: 1;
+  letter-spacing: 0.08em;
+  color: var(--neon-cream);
+  text-shadow:
+    0 0 1px var(--steel-ink),
+    0 0 2px var(--steel-ink),
+    0 0 6px var(--neon-amber),
+    0 0 14px var(--neon-amber),
+    0 0 28px var(--neon-orange),
+    0 0 48px rgba(255, 138, 31, 0.6);
+  animation: neon-flicker 6s infinite;
+}
+
+@keyframes neon-flicker {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% { opacity: 1; }
+  20%, 24%, 55% { opacity: 0.75; }
+}

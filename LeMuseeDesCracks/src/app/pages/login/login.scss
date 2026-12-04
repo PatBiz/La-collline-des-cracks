@@ -1,0 +1,137 @@
+// Shared layout (.screen, .top-bar, .gold-text…) lives in src/styles/_interior.scss
+:host {
+  display: block;
+}
+
+.login-card {
+  align-self: center;
+  width: 100%;
+  max-width: 440px;
+  margin-block: auto;
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid color-mix(in srgb, var(--gold) 40%, transparent);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--gold) 10%, var(--surface)), var(--surface) 60%);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 20px 60px -28px color-mix(in srgb, var(--gold) 55%, transparent);
+  animation: fade-in-up 0.45s ease-out both;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+
+  h1 {
+    margin: 0 0 0.4rem;
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    line-height: 1.1;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 4px;
+  margin-bottom: 1.5rem;
+  border-radius: 10px;
+  background: var(--surface-light);
+  border: 1px solid var(--border-strong);
+
+  button {
+    padding: 0.55rem;
+    border: 0;
+    border-radius: 7px;
+    background: transparent;
+    color: var(--text-muted);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+
+    &.active {
+      background: var(--gold-gradient);
+      color: var(--gold-ink);
+    }
+
+    &:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  }
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+
+  > span {
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  small {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+
+  input {
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface-light);
+    color: var(--text);
+    font: inherit;
+
+    &::placeholder { color: rgba(242, 244, 243, 0.35); }
+
+    &:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 25%, transparent);
+    }
+  }
+}
+
+.error {
+  margin: 0;
+  padding: 0.65rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, #e0604f 55%, transparent);
+  background: color-mix(in srgb, #e0604f 12%, transparent);
+  font-size: 0.85rem;
+}
+
+.submit {
+  width: 100%;
+  margin-top: 0.4rem;
+}
+
+.switch {
+  margin: 1.25rem 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+
+  button {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--gold);
+    font: inherit;
+    cursor: pointer;
+
+    &:hover { text-decoration: underline; }
+    &:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  }
+}

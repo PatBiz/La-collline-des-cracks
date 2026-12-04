@@ -1,0 +1,120 @@
+:host {
+  display: block;
+}
+
+.summon-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(320px, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+
+  @media (max-width: 860px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.wheel-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+app-roulette {
+  width: min(100%, 400px);
+}
+
+.launch {
+  min-width: 240px;
+}
+
+.status {
+  min-height: 5.5rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.hint {
+  margin: 0;
+  color: var(--text-muted);
+  text-align: center;
+
+  &.error { color: #f08a7c; }
+}
+
+.reveal {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  background: var(--surface-light);
+  border: 1px solid var(--rarity);
+  box-shadow: 0 0 30px -10px var(--rarity);
+  animation: pop 0.4s ease-out both;
+}
+
+.mini-card {
+  position: relative;
+  flex: none;
+  width: 56px;
+  aspect-ratio: 63 / 88;
+  display: grid;
+  place-items: end center;
+  padding-bottom: 6px;
+  border-radius: 6px;
+  border: 2px solid var(--rarity);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--rarity) 45%, var(--ink)), var(--ink));
+  font-size: 0.55rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--rarity);
+}
+
+.count {
+  position: absolute;
+  top: -10px;
+  right: -12px;
+  padding: 0.1rem 0.4rem;
+  border-radius: 999px;
+  background: var(--rarity);
+  color: var(--ink);
+  font-size: 0.7rem;
+}
+
+.reveal-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+
+  strong {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    color: var(--text);
+  }
+
+  b { color: var(--rarity); }
+
+  .won-names {
+    display: flex;
+    flex-direction: column;
+    color: var(--text);
+    font-style: italic;
+  }
+
+  a {
+    margin-top: 0.2rem;
+    color: var(--gold);
+    text-decoration: none;
+
+    &:hover { text-decoration: underline; }
+  }
+}
+
+@keyframes pop {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: none; }
+}

@@ -1,0 +1,28 @@
+<article class="card" [class.unknown]="!card()">
+  <header class="top">
+    <span class="rarity">{{ rarityInfo().label }}</span>
+    @if (card(); as c) {
+      <span class="code">{{ c.code }}</span>
+    }
+  </header>
+
+  @if (card(); as c) {
+    <h3 class="name">{{ c.name }}</h3>
+    <p class="meta">{{ c.year }} · {{ c.theme }}</p>
+    <p class="tags">
+      <span>{{ c.nature }}</span>
+      <span>{{ c.archetype }}</span>
+    </p>
+    <p class="description">{{ c.description }}</p>
+    <footer class="stats">
+      <span class="stat" aria-label="Attaque {{ c.attack }}"><span aria-hidden="true">⚔</span> {{ c.attack }}</span>
+      <span class="stat" aria-label="Défense {{ c.defense }}"><span aria-hidden="true">⛨</span> {{ c.defense }}</span>
+    </footer>
+  } @else {
+    <div class="back" aria-label="Carte inconnue">?</div>
+  }
+
+  @if (copies() > 1) {
+    <span class="copies" aria-label="{{ copies() }} exemplaires">×{{ copies() }}</span>
+  }
+</article>

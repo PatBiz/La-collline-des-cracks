@@ -1,6 +1,30 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global styles. Component-specific styles live next to each component. */
+@use "styles/theme";
+@use "styles/interior";
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
 body {
-  padding: 0;
   margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--steel-ink);
+  color: var(--neon-cream);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }

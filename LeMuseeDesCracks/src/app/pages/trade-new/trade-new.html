@@ -1,0 +1,87 @@
+<main class="screen">
+  <header class="top-bar">
+    <a appGoldButton variant="ghost" routerLink="/echanges">
+      <span aria-hidden="true">←</span> Mes échanges
+    </a>
+    <div class="top-actions">
+      <app-profile-menu />
+    </div>
+  </header>
+
+  <section class="panel trade-new">
+    <header class="panel-header">
+      <h1>Nouvel <span class="gold-text">échange</span></h1>
+      <p>Choisissez librement les cartes de chaque côté : aucune contrainte de rareté ni de nombre</p>
+    </header>
+
+    <section class="friend-step" aria-labelledby="friend-title">
+      <h2 id="friend-title">Avec qui ?</h2>
+      @if (friends.status() === 'loading' && friends.list().length === 0) {
+        <p class="hint">Chargement de vos amis…</p>
+      } @else if (friends.list().length === 0) {
+        <p class="hint">
+          Vous ne pouvez échanger qu’avec vos amis.
+          <a routerLink="/profil">Ajoutez un ami</a> depuis votre profil.
+        </p>
+      } @else {
+        <div class="friend-chips" role="radiogroup" aria-label="Ami">
+          @for (f of friends.list(); track f.id) {
+            <button
+              type="button"
+              role="radio"
+              [attr.aria-checked]="friend()?.id === f.id"
+              [class.active]="friend()?.id === f.id"
+              (click)="selectFriend(f)"
+            >
+              <span class="avatar" aria-hidden="true">{{ f.pseudo.charAt(0).toUpperCase() }}</span>
+              {{ f.pseudo }}
+            </button>
+          }
+        </div>
+      }
+    </section>
+
+    @if (friend(); as f) {
+      <div class="pickers">
+        <app-card-picker
+          heading="Vous donnez"
+          [entries]="collection.entries()"
+          [selection]="give()"
+          (selectionChange)="give.set($event)"
+          emptyText="Vous n’avez pas encore de cartes."
+        />
+
+        <span class="swap" aria-hidden="true">⇄</span>
+
+        @if (friendCardsStatus() === 'loading') {
+          <p class="hint">Chargement de la collection de {{ f.pseudo }}…</p>
+        } @else {
+          <app-card-picker
+            [heading]="'Vous recevez de ' + f.pseudo"
+            [entries]="friendCards()"
+            [selection]="receive()"
+            (selectionChange)="receive.set($event)"
+            [emptyText]="f.pseudo + ' n’a pas encore de cartes.'"
+          />
+        }
+      </div>
+
+      <footer class="summary">
+        <p>
+          Vous donnez <strong>{{ giveCount() }}</strong> carte{{ giveCount() > 1 ? 's' : '' }}
+          et recevez <strong>{{ receiveCount() }}</strong> carte{{ receiveCount() > 1 ? 's' : '' }}
+          @if (receiveCount() === 0 && giveCount() > 0) {
+            <span class="gift">(un cadeau !)</span>
+          }
+          <small class="lifetime">Sans réponse, l’offre expire au bout de {{ lifetime }}.</small>
+        </p>
+        @if (error(); as message) {
+          <p class="error" role="alert">{{ message }}</p>
+        }
+        <button appGoldButton type="button" [disabled]="!canSend()" (click)="send()">
+          {{ busy() ? 'Envoi…' : 'Envoyer l’offre à ' + f.pseudo }}
+        </button>
+      </footer>
+    }
+  </section>
+</main>
