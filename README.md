@@ -4,6 +4,12 @@ Jeu de cartes à collectionner (TCG) réalisé pendant la **Nuit de l'Info 2026*
 
 Les cartes représentent les grandes réussites de demain (santé, espace, énergie, climat…). On les obtient en misant des tickets sur une **roulette de casino**, puis on les collectionne et on les échange avec ses amis.
 
+## 🌐 Jouer en ligne
+
+👉 **[https://nas.tail519d2f.ts.net:8443/](https://nas.tail519d2f.ts.net:8443/)**
+
+Créez un compte depuis la page d'accueil (bouton « Play ») et lancez votre première invocation : chaque nouveau compte commence avec 5 tickets.
+
 ---
 
 ## ✨ Fonctionnalités
@@ -146,6 +152,8 @@ Pour rendre le jeu public via Tailscale Funnel :
 ```bash
 sudo tailscale funnel --bg --https=8443 http://127.0.0.1:8083
 ```
+
+Le jeu est alors accessible sur [https://nas.tail519d2f.ts.net:8443/](https://nas.tail519d2f.ts.net:8443/).
 
 ---
 
