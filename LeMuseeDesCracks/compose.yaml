@@ -16,8 +16,10 @@ services:
     mem_limit: 512m
 
   front:
-    image: nginxinc/nginx-unprivileged:alpine
+    build: .
     restart: unless-stopped
+    depends_on:
+      - backend
     ports:
       - 127.0.0.1:8083:8080
     networks:
