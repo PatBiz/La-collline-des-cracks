@@ -1,0 +1,14 @@
+# Never send these to the Docker build (secrets, Windows-only binaries, caches)
+.env
+.env.*
+node_modules
+dist
+.angular
+.git
+.idea
+.vscode
+Claude outputs
+*.log
+compose.yaml
+Dockerfile
+.dockerignore

@@ -42,3 +42,6 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Secrets for docker compose (DATABASE_URL, SESSION_SECRET…)
+.env

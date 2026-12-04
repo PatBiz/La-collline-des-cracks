@@ -1,0 +1,11 @@
+# Never send these to the Docker build
+.env
+.env.*
+node_modules
+scripts
+db/*.sql
+db/cards
+*.log
+.git
+Dockerfile
+.dockerignore

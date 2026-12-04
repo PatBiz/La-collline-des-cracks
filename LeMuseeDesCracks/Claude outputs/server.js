@@ -17,7 +17,10 @@ import { NotEnoughTickets, refreshTickets, spendTickets } from './tickets.js';
 import { tradeRoutes } from './trades.js';
 
 const app = express();
-app.set('trust proxy', 1);
+// Number of reverse proxies in front of the API (the nginx front = 1). If another proxy sits in
+// front of nginx on the host (Caddy, Traefik, nginx…), set TRUST_PROXY=2 in .env so the real
+// player IP is used for the login rate limit.
+app.set('trust proxy', process.env.TRUST_PROXY === undefined ? 1 : Number(process.env.TRUST_PROXY));
 app.use(express.json({ limit: '100kb' }));
 
 const pool = new pg.Pool({
