@@ -5,10 +5,17 @@ export interface RoulettePocket {
   readonly color: RouletteColor;
 }
 
-// Ordre réel des cases d'une roulette européenne, dans le sens horaire.
-const numbers = [0, 32, 15, 19, 4, 21, 2, 25, 17, 34, 6, 27, 13, 36, 11, 30, 8, 23,
-  10, 5, 24, 16, 33, 1, 20, 14, 31, 9, 22, 18, 29, 7, 28, 12, 35, 3, 26];
-const reds = new Set([1, 3, 5, 7, 9, 12, 14, 16, 18, 19, 21, 23, 25, 27, 30, 32, 34, 36]);
+// Roue du jeu : le 0 (vert) + les numéros 1 à 12, chacun présent 3 fois (37 cases).
+// Chaque numéro garde une seule couleur (6 rouges, 6 noirs), et les cases alternent
+// rouge / noir comme sur une vraie roulette. Probabilités par lancer :
+//   couleur rouge ou noire : 18/37 — un numéro : 3/37 — vert (0) : 1/37
+const reds = new Set([1, 3, 5, 7, 9, 12]);
+// Un ordre différent pour chaque tiers de la roue, pour que les copies d'un même
+// numéro soient bien réparties (jamais voisines).
+const redThirds = [[1, 9, 5, 12, 3, 7], [5, 12, 1, 7, 9, 3], [9, 3, 7, 5, 1, 12]];
+const blackThirds = [[10, 2, 11, 6, 8, 4], [8, 11, 4, 10, 2, 6], [2, 6, 10, 8, 4, 11]];
+// Dans le sens horaire, en partant du 0.
+const numbers = [0, ...redThirds.flatMap((redRow, t) => redRow.flatMap((red, k) => [red, blackThirds[t][k]]))];
 
 export const POCKETS: readonly RoulettePocket[] = numbers.map(number => ({
   number,

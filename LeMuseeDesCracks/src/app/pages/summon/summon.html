@@ -1,0 +1,63 @@
+<main class="screen">
+  <header class="top-bar">
+    <a appGoldButton variant="ghost" routerLink="/casino">
+      <span aria-hidden="true">←</span> Menu
+    </a>
+    <app-ticket-chip />
+  </header>
+
+  <section class="panel">
+    <header class="panel-header">
+      <h1><span class="gold-text">Invocation</span></h1>
+      <p>Misez un ticket : plus le pari est risqué, plus la carte est rare</p>
+    </header>
+
+    <div class="summon-layout">
+      <div class="wheel-area">
+        <app-roulette />
+
+        <button appGoldButton type="button" class="launch" [disabled]="!canLaunch()" (click)="launch()">
+          @if (roulette.spinning()) {
+            La roue tourne…
+          } @else {
+            Lancer la roue · {{ stake() }} ticket{{ stake() > 1 ? 's' : '' }}
+          }
+        </button>
+
+        <div class="status" aria-live="polite">
+          @if (roulette.spinning()) {
+            <p class="hint">Rien ne va plus…</p>
+          } @else if (summon.lastOutcome(); as outcome) {
+            <div class="reveal" [style.--rarity]="rarities[outcome.rarity].color">
+              <div class="mini-card" aria-hidden="true">
+                @if (outcome.stake > 1) {
+                  <span class="count">×{{ outcome.stake }}</span>
+                }
+                <span>{{ rarities[outcome.rarity].label }}</span>
+              </div>
+              <div class="reveal-text">
+                <strong>{{ outcome.won ? 'Gagné !' : 'Perdu…' }}</strong>
+                <span>La bille est tombée sur le {{ outcome.pocketNumber }}.</span>
+                @if (outcome.stake > 1) {
+                  <span>Vous obtenez <b>{{ outcome.stake }} cartes {{ rarities[outcome.rarity].label }}</b>.</span>
+                } @else {
+                  <span>Vous obtenez une carte <b>{{ rarities[outcome.rarity].label }}</b>.</span>
+                }
+                <a routerLink="/collection">Voir la collection →</a>
+              </div>
+            </div>
+          } @else if (tickets.count() < 1) {
+            <p class="hint">
+              Plus de tickets.
+              @if (tickets.nextIn(); as ms) { Prochain dans {{ format(ms) }}. }
+            </p>
+          } @else if (!summon.bet()) {
+            <p class="hint">Choisissez une mise à droite.</p>
+          }
+        </div>
+      </div>
+
+      <app-bet-board />
+    </div>
+  </section>
+</main>

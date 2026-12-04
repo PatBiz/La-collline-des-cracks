@@ -1,4 +1,4 @@
-<div class="roulette" role="img" aria-label="Roulette européenne avec 37 cases numérotées">
+<div class="roulette" role="img" aria-label="Roulette de 37 cases : le 0 et les numéros 1 à 12, chacun 3 fois">
   <div class="pointer" aria-hidden="true"></div>
   <div class="rim">
     <div class="wheel"
@@ -6,7 +6,7 @@
          [style.transform]="'rotate(' + roulette.rotation() + 'deg)'"
          [style.transition-duration.ms]="roulette.duration"
          (transitionend)="onTransitionEnd($event)">
-      @for (pocket of roulette.pockets; track pocket.number; let i = $index) {
+      @for (pocket of roulette.pockets; track $index; let i = $index) {
         <div class="number" [style.transform]="'rotate(' + i * angle + 'deg)'">
           <span>{{ pocket.number }}</span>
         </div>

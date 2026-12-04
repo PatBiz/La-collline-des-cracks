@@ -1,0 +1,105 @@
+// Layout shared by every interior screen (casino hub, summon…).
+// Dark, flat, WikiMasters-like, with a golden accent.
+
+.screen {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1.5rem;
+  color: var(--text);
+  font-family: var(--font-body);
+  background:
+    radial-gradient(ellipse 70% 45% at 50% 0%, rgba(232, 185, 74, 0.12), transparent 70%),
+    var(--ink);
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding: 0.55rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 999px;
+  backdrop-filter: blur(14px);
+
+  .chip-label {
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+  }
+
+  .chip-value {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: var(--gold);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+// Frosted card with a golden tint
+.panel {
+  align-self: center;
+  width: 100%;
+  max-width: 980px;
+  margin-block: auto;
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent);
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--gold) 12%, var(--surface)) 0%,
+    color-mix(in srgb, var(--gold) 4%, var(--surface)) 55%
+  );
+  backdrop-filter: blur(14px);
+  box-shadow: 0 20px 60px -28px color-mix(in srgb, var(--gold) 55%, transparent);
+  animation: fade-in-up 0.45s ease-out both;
+}
+
+.panel-header {
+  text-align: center;
+  margin-bottom: 1.75rem;
+
+  h1 {
+    margin: 0 0 0.4rem;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: clamp(2rem, 5vw, 2.6rem);
+    line-height: 1.1;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+}
+
+.gold-text {
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

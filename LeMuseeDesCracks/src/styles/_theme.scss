@@ -1,0 +1,37 @@
+// Shared palette, taken from the casino background images.
+// Available everywhere as CSS variables: var(--neon-amber), var(--steel-dark)…
+:root {
+  --neon-cream: #fff3dc;
+  --neon-amber: #ffb648;
+  --neon-orange: #ff8a1f;
+  --led-blue: #7fc4ff;
+  --steel-light: #c9ccd1;
+  --steel-mid: #8d9198;
+  --steel-dark: #3a3e45;
+  --steel-ink: #1d2026;
+
+  --font-neon: "Comfortaa", "Josefin Sans", sans-serif;
+  --font-deco: "Josefin Sans", "Segoe UI", sans-serif;
+  --font-heading: "Outfit", "Inter", sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  // Brushed-steel surface used by the sign and the buttons
+  --steel-surface:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.05) 0 2px, transparent 2px 5px),
+    linear-gradient(180deg, #62676f 0%, var(--steel-dark) 50%, #282b31 100%);
+
+  // ---- Interior screens: dark & flat (WikiMasters-like), with a golden accent ----
+  --ink: #0c0d0c;
+  --surface: rgba(19, 22, 21, 0.88);
+  --surface-light: #1b1f1d;
+  --border-soft: rgba(200, 208, 203, 0.12);
+  --border-strong: #2e3431;
+  --text: #f2f4f3;
+  --text-muted: rgba(242, 244, 243, 0.6);
+
+  --gold: #e8b94a;
+  --gold-light: #f7dc8a;
+  --gold-deep: #b8862b;
+  --gold-ink: #1a1306;
+  --gold-gradient: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 45%, var(--gold-deep) 100%);
+}

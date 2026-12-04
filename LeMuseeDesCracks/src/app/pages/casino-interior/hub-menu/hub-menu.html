@@ -1,0 +1,27 @@
+<nav aria-label="Menu principal">
+  <ul class="menu">
+    @for (entry of entries; track entry.label) {
+      <li>
+        @if (entry.route) {
+          <a class="entry" [routerLink]="entry.route">
+            <span class="icon" aria-hidden="true">{{ entry.icon }}</span>
+            <span class="text">
+              <span class="label">{{ entry.label }}</span>
+              <span class="desc">{{ entry.description }}</span>
+            </span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        } @else {
+          <div class="entry soon" aria-disabled="true">
+            <span class="icon" aria-hidden="true">{{ entry.icon }}</span>
+            <span class="text">
+              <span class="label">{{ entry.label }}</span>
+              <span class="desc">{{ entry.description }}</span>
+            </span>
+            <span class="badge">Bientôt</span>
+          </div>
+        }
+      </li>
+    }
+  </ul>
+</nav>
