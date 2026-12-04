@@ -51,18 +51,14 @@
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
   gap: 1rem;
 }
 
 // Trading-card proportions (63 × 88 mm)
-.card-slot,
-.card {
+.card-slot {
   aspect-ratio: 63 / 88;
   border-radius: 12px;
-}
-
-.card-slot {
   display: grid;
   place-items: center;
   background: var(--surface-light);
@@ -73,36 +69,18 @@
   font-weight: 700;
 }
 
-.card {
-  display: flex;
-  flex-direction: column;
-  padding: 8px;
-  border: 2px solid var(--rarity);
-  background: linear-gradient(160deg, color-mix(in srgb, var(--rarity) 35%, var(--ink)), var(--ink) 75%);
-  box-shadow: 0 10px 30px -18px var(--rarity);
-  transition: transform 0.2s ease;
+.warning {
+  margin: 0 0 1.5rem;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, #e0604f 50%, transparent);
+  background: color-mix(in srgb, #e0604f 10%, transparent);
+  font-size: 0.85rem;
+  text-align: center;
+}
 
-  &:hover { transform: translateY(-4px); }
-
-  .art {
-    flex: 1;
-    display: grid;
-    place-items: center;
-    border-radius: 6px;
-    background: rgba(0, 0, 0, 0.35);
-    font-family: var(--font-heading);
-    font-size: 2rem;
-    font-weight: 700;
-    color: color-mix(in srgb, var(--rarity) 60%, transparent);
-  }
-
-  .rarity {
-    padding-top: 6px;
-    text-align: center;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--rarity);
-  }
+.loading {
+  margin: 2rem 0;
+  text-align: center;
+  color: var(--text-muted);
 }

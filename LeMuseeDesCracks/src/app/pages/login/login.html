@@ -1,0 +1,94 @@
+<main class="screen login-screen">
+  <header class="top-bar">
+    <a appGoldButton variant="ghost" routerLink="/">
+      <span aria-hidden="true">←</span> Accueil
+    </a>
+  </header>
+
+  <section class="login-card" aria-labelledby="login-title">
+    <header class="login-header">
+      <h1 id="login-title">Le Musée des <span class="gold-text">Cracks</span></h1>
+      <p>Collectionnez les cartes des grandes réussites de demain</p>
+    </header>
+
+    <div class="tabs" role="tablist" aria-label="Connexion ou inscription">
+      <button type="button" role="tab" [attr.aria-selected]="!isRegister()" [class.active]="!isRegister()" (click)="setMode('login')">
+        Connexion
+      </button>
+      <button type="button" role="tab" [attr.aria-selected]="isRegister()" [class.active]="isRegister()" (click)="setMode('register')">
+        Inscription
+      </button>
+    </div>
+
+    <form (submit)="submit($event)" novalidate>
+      <label class="field">
+        <span>Pseudo</span>
+        <input
+          type="text"
+          name="pseudo"
+          autocomplete="username"
+          maxlength="20"
+          placeholder="Votre pseudo"
+          required
+          [value]="pseudo()"
+          (input)="pseudo.set(value($event))"
+        />
+      </label>
+
+      <label class="field">
+        <span>Mot de passe</span>
+        <input
+          type="password"
+          name="password"
+          [attr.autocomplete]="isRegister() ? 'new-password' : 'current-password'"
+          [attr.maxlength]="passwordMax"
+          placeholder="••••••••"
+          required
+          [value]="password()"
+          (input)="password.set(value($event))"
+        />
+        @if (isRegister()) {
+          <small>Au moins {{ passwordMin }} caractères.</small>
+        }
+      </label>
+
+      @if (isRegister()) {
+        <label class="field">
+          <span>Confirmer le mot de passe</span>
+          <input
+            type="password"
+            name="confirm"
+            autocomplete="new-password"
+            [attr.maxlength]="passwordMax"
+            placeholder="••••••••"
+            required
+            [value]="confirm()"
+            (input)="confirm.set(value($event))"
+          />
+        </label>
+      }
+
+      @if (error(); as message) {
+        <p class="error" role="alert">{{ message }}</p>
+      }
+
+      <button appGoldButton type="submit" class="submit" [disabled]="busy()">
+        @if (busy()) {
+          Un instant…
+        } @else {
+          {{ isRegister() ? 'Créer mon compte' : 'Se connecter' }}
+        }
+      </button>
+    </form>
+
+    <p class="switch">
+      @if (isRegister()) {
+        Déjà un compte ?
+        <button type="button" (click)="setMode('login')">Se connecter</button>
+      } @else {
+        Pas encore de compte ?
+        <button type="button" (click)="setMode('register')">Créer un compte</button>
+      }
+    </p>
+  </section>
+</main>

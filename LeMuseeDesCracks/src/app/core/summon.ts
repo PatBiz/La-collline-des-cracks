@@ -1,7 +1,7 @@
 import { Injectable, signal } from '@angular/core';
 
 import { Bet } from './bet';
-import { Rarity } from './cards';
+import { Card, Rarity } from './cards';
 
 export interface SummonOutcome {
   readonly bet: Bet;
@@ -9,6 +9,8 @@ export interface SummonOutcome {
   readonly pocketNumber: number;
   readonly won: boolean;
   readonly rarity: Rarity;
+  /** The catalogue cards won (empty if the catalogue was unavailable). */
+  readonly cards: readonly Card[];
 }
 
 /** The bet being prepared and the last result, shared by the summon screens. */

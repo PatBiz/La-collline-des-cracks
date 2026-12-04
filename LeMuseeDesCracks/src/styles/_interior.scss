@@ -103,3 +103,10 @@
     transform: none;
   }
 }
+
+// Right side of the top bar: tickets, profile…
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}

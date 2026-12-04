@@ -1,0 +1,100 @@
+<main class="screen">
+  <header class="top-bar">
+    <a appGoldButton variant="ghost" routerLink="/casino">
+      <span aria-hidden="true">←</span> Menu
+    </a>
+    <div class="top-actions">
+      <app-profile-menu />
+    </div>
+  </header>
+
+  <section class="panel trades">
+    <header class="panel-header">
+      <h1>Mes <span class="gold-text">Échanges</span></h1>
+      <p>Échangez n’importe quelles cartes avec vos amis, en nombre libre de chaque côté</p>
+    </header>
+
+    <div class="toolbar">
+      <a appGoldButton routerLink="/echanges/nouveau">+ Nouvel échange</a>
+    </div>
+
+    @if (message(); as m) {
+      <p class="message" [class.error]="m.kind === 'error'" role="status">{{ m.text }}</p>
+    }
+
+    @if (trades.status() === 'loading') {
+      <p class="empty">Chargement…</p>
+    } @else if (trades.status() === 'error') {
+      <p class="empty">Impossible de charger vos échanges pour le moment.</p>
+    } @else {
+      <section aria-labelledby="incoming-title">
+        <h2 id="incoming-title">Offres reçues <span class="count">{{ trades.incoming().length }}</span></h2>
+        @for (item of trades.incoming(); track item.trade.id) {
+          <article class="trade incoming">
+            <header>
+              <strong>{{ item.partner.pseudo }}</strong> vous propose un échange
+              <time>{{ item.trade.createdAt | date: 'd MMM, HH:mm' }}</time>
+              <span class="expires" [class.soon]="msLeft(item) < 3600000">
+                {{ isExpired(item) ? 'Expirée' : 'Expire dans ' + remaining(item) }}
+              </span>
+            </header>
+            <div class="sides">
+              <div><h3>Vous recevez</h3><app-trade-lines [lines]="item.receive" /></div>
+              <span class="arrows" aria-hidden="true">⇄</span>
+              <div><h3>Vous donnez</h3><app-trade-lines [lines]="item.give" /></div>
+            </div>
+            <footer>
+              <button appGoldButton variant="ghost" type="button" [disabled]="busyId() === item.trade.id || isExpired(item)" (click)="act(item, 'decline')">Refuser</button>
+              <button appGoldButton type="button" [disabled]="busyId() === item.trade.id || isExpired(item)" (click)="act(item, 'accept')">Accepter</button>
+            </footer>
+          </article>
+        } @empty {
+          <p class="empty">Aucune offre en attente.</p>
+        }
+      </section>
+
+      <section aria-labelledby="outgoing-title">
+        <h2 id="outgoing-title">Offres envoyées <span class="count">{{ trades.outgoing().length }}</span></h2>
+        @for (item of trades.outgoing(); track item.trade.id) {
+          <article class="trade">
+            <header>
+              Offre à <strong>{{ item.partner.pseudo }}</strong>, en attente de réponse
+              <time>{{ item.trade.createdAt | date: 'd MMM, HH:mm' }}</time>
+              <span class="expires" [class.soon]="msLeft(item) < 3600000">
+                {{ isExpired(item) ? 'Expirée' : 'Expire dans ' + remaining(item) }}
+              </span>
+            </header>
+            <div class="sides">
+              <div><h3>Vous donnez</h3><app-trade-lines [lines]="item.give" /></div>
+              <span class="arrows" aria-hidden="true">⇄</span>
+              <div><h3>Vous recevez</h3><app-trade-lines [lines]="item.receive" /></div>
+            </div>
+            <footer>
+              <button appGoldButton variant="ghost" type="button" [disabled]="busyId() === item.trade.id || isExpired(item)" (click)="act(item, 'cancel')">Annuler l’offre</button>
+            </footer>
+          </article>
+        } @empty {
+          <p class="empty">Aucune offre envoyée en attente.</p>
+        }
+      </section>
+
+      @if (trades.history().length > 0) {
+        <section aria-labelledby="history-title">
+          <h2 id="history-title">Historique <small>(30 derniers jours)</small></h2>
+          <ul class="history">
+            @for (item of trades.history(); track item.trade.id) {
+              <li>
+                <span class="status {{ item.trade.status }}">{{ statusLabels[item.trade.status] }}</span>
+                <span class="who">
+                  {{ item.sentByMe ? 'Offre à' : 'Offre de' }} <strong>{{ item.partner.pseudo }}</strong>
+                </span>
+                <span class="sizes">{{ count(item.give) }} contre {{ count(item.receive) }} carte{{ count(item.receive) > 1 ? 's' : '' }}</span>
+                <time>{{ (item.trade.respondedAt ?? item.trade.createdAt) | date: 'd MMM' }}</time>
+              </li>
+            }
+          </ul>
+        </section>
+      }
+    }
+  </section>
+</main>

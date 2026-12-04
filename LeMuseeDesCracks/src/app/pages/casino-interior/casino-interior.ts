@@ -6,12 +6,13 @@ import { RouletteService } from '../../../service/roulette.service';
 import { GameState } from '../../core/game-state';
 import { Tickets } from '../../core/tickets';
 import { GoldButton } from '../../shared/gold-button/gold-button';
+import { ProfileMenu } from '../../shared/profile-menu/profile-menu';
 import { TicketChip } from '../../shared/ticket-chip/ticket-chip';
 import { HubMenu } from './hub-menu/hub-menu';
 
 @Component({
   selector: 'app-casino-interior',
-  imports: [RouterLink, GoldButton, RouletteComponent, HubMenu, TicketChip],
+  imports: [RouterLink, GoldButton, RouletteComponent, HubMenu, TicketChip, ProfileMenu],
   // The preview wheel gets its own RouletteService (it never spins here)
   providers: [RouletteService],
   templateUrl: './casino-interior.html',

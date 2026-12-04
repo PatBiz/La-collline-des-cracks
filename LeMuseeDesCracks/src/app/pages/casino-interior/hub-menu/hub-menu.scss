@@ -100,3 +100,15 @@ a.entry {
   color: var(--gold);
   border: 1px solid color-mix(in srgb, var(--gold) 40%, transparent);
 }
+
+.pending {
+  min-width: 1.5rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: #e0604f;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: center;
+  box-shadow: 0 0 12px rgba(224, 96, 79, 0.6);
+}

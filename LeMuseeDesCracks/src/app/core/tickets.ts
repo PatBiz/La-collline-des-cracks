@@ -1,70 +1,114 @@
-import { DestroyRef, Injectable, computed, inject, signal } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+import { DestroyRef, Injectable, computed, effect, inject, signal } from '@angular/core';
+import { firstValueFrom } from 'rxjs';
 
-import { loadJson, saveJson } from './storage';
+import { Auth } from './auth';
 
-export const TICKET_MAX = 5; // time regeneration stops at this amount
-export const TICKET_START = TICKET_MAX; // new players start full
-export const TICKET_REGEN_MS = 2 * 60 * 60 * 1000; // one ticket every 2 hours
-
-interface TicketSave {
-  tickets: number;
-  /** When the current regeneration period started. */
-  since: number;
+/** Ticket state as sent by the backend (GET /api/me/tickets, see backend/tickets.js). */
+export interface TicketState {
+  readonly count: number;
+  readonly max: number;
+  /** Milliseconds until the next free ticket, null when full. */
+  readonly nextInMs: number | null;
+  readonly regenMinutes: number;
 }
 
-const STORAGE_KEY = 'musee-des-cracks.tickets';
-
-/** Summon tickets: regenerate over time, can also be granted (e.g. battle rewards). */
+/**
+ * Summon tickets of the logged-in account. The server owns the count and the regeneration
+ * (one counter per account, the same on every browser); this service shows it and runs the
+ * countdown locally between two server answers.
+ */
 @Injectable({ providedIn: 'root' })
 export class Tickets {
-  private readonly state = signal<TicketSave>(loadJson(STORAGE_KEY, { tickets: TICKET_START, since: Date.now() }));
-  /** Ticks every second so the countdown stays live. */
+  private readonly http = inject(HttpClient);
+
+  private readonly serverCount = signal(0);
+  /** Tickets set aside for a spin in progress (shown as spent before the server confirms). */
+  private readonly reserved = signal(0);
+  /** Date.now() at which the next ticket arrives, null when full. */
+  private readonly nextAt = signal<number | null>(null);
+  /** Ticks every second for the countdown. */
   private readonly now = signal(Date.now());
 
-  readonly count = computed(() => this.state().tickets);
-  readonly max = TICKET_MAX;
-  readonly isFull = computed(() => this.count() >= TICKET_MAX);
+  readonly max = signal(5);
+  readonly status = signal<'idle' | 'loading' | 'ready' | 'error'>('idle');
+  readonly count = computed(() => Math.max(0, this.serverCount() - this.reserved()));
+  readonly isFull = computed(() => this.count() >= this.max());
   /** Milliseconds until the next free ticket, or null when full. */
-  readonly nextIn = computed(() =>
-    this.isFull() ? null : Math.max(0, this.state().since + TICKET_REGEN_MS - this.now()),
-  );
+  readonly nextIn = computed(() => {
+    const at = this.nextAt();
+    return at === null ? null : Math.max(0, at - this.now());
+  });
+
+  private loading: Promise<void> | null = null;
 
   constructor() {
-    this.regenerate();
+    // Each account has its own tickets: reload whenever the logged-in player changes
+    const auth = inject(Auth);
+    effect(() => {
+      const userId = auth.user()?.id;
+      if (userId === undefined) this.reset();
+      else void this.load();
+    });
+
     const timer = setInterval(() => {
       this.now.set(Date.now());
-      this.regenerate();
+      // A ticket just regenerated: ask the server for the new count
+      const at = this.nextAt();
+      if (at !== null && at <= Date.now() && this.status() === 'ready' && auth.user()) void this.load();
     }, 1000);
     inject(DestroyRef).onDestroy(() => clearInterval(timer));
+
+    // Tickets used to be stored in the browser: forget that old shared counter
+    try {
+      localStorage.removeItem('musee-des-cracks.tickets');
+    } catch {
+      /* storage unavailable */
+    }
   }
 
-  /** Spend tickets; returns false if there aren't enough. */
-  spend(amount = 1): boolean {
-    const { tickets, since } = this.state();
-    if (tickets < amount) return false;
-    // If we were full, the 2h countdown starts now.
-    this.save({ tickets: tickets - amount, since: tickets >= TICKET_MAX ? Date.now() : since });
+  /** (Re)loads the account's tickets from the backend. */
+  load(): Promise<void> {
+    this.loading ??= firstValueFrom(this.http.get<TicketState>('/api/me/tickets'))
+      .then((state) => this.apply(state))
+      .catch((err) => {
+        console.error('Tickets unavailable', err);
+        this.status.set('error');
+      })
+      .finally(() => (this.loading = null));
+    return this.loading;
+  }
+
+  /** Uses a state returned by the backend (e.g. after a summon). */
+  apply(state: TicketState): void {
+    this.serverCount.set(state.count);
+    this.max.set(state.max);
+    this.nextAt.set(state.nextInMs === null ? null : Date.now() + state.nextInMs);
+    this.reserved.set(0);
+    this.status.set('ready');
+  }
+
+  /**
+   * Sets tickets aside for a spin (the server really spends them when the cards are drawn).
+   * Returns false if there aren't enough.
+   */
+  reserve(amount: number): boolean {
+    if (this.count() < amount) return false;
+    this.reserved.update((r) => r + amount);
     return true;
   }
 
-  /** Give tickets (battle rewards…). Can go above the regeneration cap. */
-  grant(amount: number): void {
-    this.save({ ...this.state(), tickets: this.state().tickets + amount });
+  /** The spin couldn't be saved: nothing was spent, show the server's count again. */
+  release(): void {
+    this.reserved.set(0);
+    void this.load();
   }
 
-  private regenerate(): void {
-    const now = Date.now();
-    const { tickets, since } = this.state();
-    if (tickets >= TICKET_MAX) return; // full: the countdown restarts when a ticket is spent
-    const gained = Math.floor((now - since) / TICKET_REGEN_MS);
-    if (gained <= 0) return;
-    const next = Math.min(TICKET_MAX, tickets + gained);
-    this.save({ tickets: next, since: next >= TICKET_MAX ? now : since + gained * TICKET_REGEN_MS });
-  }
-
-  private save(value: TicketSave): void {
-    this.state.set(value);
-    saveJson(STORAGE_KEY, value);
+  private reset(): void {
+    this.serverCount.set(0);
+    this.reserved.set(0);
+    this.nextAt.set(null);
+    this.status.set('idle');
   }
 }
 

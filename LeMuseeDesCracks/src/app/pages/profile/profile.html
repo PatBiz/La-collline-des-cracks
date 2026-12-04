@@ -1,0 +1,91 @@
+<main class="screen">
+  <header class="top-bar">
+    <a appGoldButton variant="ghost" routerLink="/casino">
+      <span aria-hidden="true">←</span> Menu
+    </a>
+    <div class="top-actions">
+      <app-ticket-chip />
+      <app-profile-menu />
+    </div>
+  </header>
+
+  @if (auth.user(); as user) {
+    <section class="panel profile">
+      <header class="identity">
+        <span class="avatar" aria-hidden="true">{{ initial() }}</span>
+        <div>
+          <h1>{{ user.pseudo }}</h1>
+          <p>Membre depuis le {{ user.createdAt | date: 'longDate' }}</p>
+        </div>
+      </header>
+
+      <ul class="stats">
+        <li>
+          <strong>{{ collection.total() }}</strong>
+          <span>cartes</span>
+        </li>
+        <li>
+          <strong>{{ collection.entries().length }}</strong>
+          <span>cartes différentes</span>
+        </li>
+        <li>
+          <strong>{{ friends.list().length }}</strong>
+          <span>ami{{ friends.list().length > 1 ? 's' : '' }}</span>
+        </li>
+      </ul>
+
+      <section class="friends" aria-labelledby="friends-title">
+        <h2 id="friends-title">Mes amis</h2>
+
+        <form class="add-friend" (submit)="addFriend($event)">
+          <input
+            type="text"
+            name="friend"
+            maxlength="20"
+            placeholder="Pseudo d’un joueur"
+            aria-label="Pseudo du joueur à ajouter"
+            [value]="newFriend()"
+            (input)="newFriend.set(value($event))"
+          />
+          <button appGoldButton type="submit" [disabled]="busy() || !newFriend().trim()">Ajouter</button>
+        </form>
+
+        @if (message(); as m) {
+          <p class="message" [class.error]="m.kind === 'error'" role="status">{{ m.text }}</p>
+        }
+
+        @switch (friends.status()) {
+          @case ('loading') {
+            <p class="empty">Chargement…</p>
+          }
+          @case ('error') {
+            <p class="empty">Impossible de charger vos amis pour le moment.</p>
+          }
+          @default {
+            @if (friends.list().length === 0) {
+              <p class="empty">Pas encore d’amis. Ajoutez un joueur avec son pseudo !</p>
+            } @else {
+              <ul class="friend-list">
+                @for (friend of friends.list(); track friend.id) {
+                  <li>
+                    <span class="avatar small" aria-hidden="true">{{ friend.pseudo.charAt(0).toUpperCase() }}</span>
+                    <span class="friend-name">{{ friend.pseudo }}</span>
+                    <a class="trade-link" routerLink="/echanges/nouveau" [queryParams]="{ ami: friend.id }">Échanger</a>
+                    <!-- TODO: a battle button once that feature exists -->
+                    <button type="button" class="remove" [attr.aria-label]="'Retirer ' + friend.pseudo + ' de mes amis'" (click)="removeFriend(friend)">
+                      Retirer
+                    </button>
+                  </li>
+                }
+              </ul>
+            }
+          }
+        }
+      </section>
+
+      <footer class="profile-footer">
+        <button appGoldButton variant="ghost" type="button" (click)="auth.logout()">Se déconnecter</button>
+      </footer>
+    </section>
+  }
+</main>

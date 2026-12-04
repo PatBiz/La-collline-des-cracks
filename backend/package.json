@@ -1,0 +1,18 @@
+{
+    "name": "musee-des-cracks-backend",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "start": "node --env-file=.env server.js",
+        "dev": "node --watch --env-file=.env server.js",
+        "db:import": "node --env-file=.env scripts/import-cards.js",
+        "db:check": "node scripts/import-cards.js --dry"
+    },
+    "dependencies": {
+        "express": "^5.1.0",
+        "pg": "^8.13.0"
+    },
+    "devDependencies": {
+        "@types/node": "^26.6.11"
+    }
+}

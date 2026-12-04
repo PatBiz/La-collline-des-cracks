@@ -1,0 +1,132 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.picker-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+
+  h2 {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+  }
+}
+
+.picked-total {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.search {
+  padding: 0.55rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-light);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.88rem;
+
+  &:focus {
+    outline: none;
+    border-color: var(--gold);
+  }
+}
+
+.rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 26rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  scrollbar-color: var(--border-strong) transparent;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.5rem 0.6rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface-light);
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+
+    &.selected {
+      border-color: var(--rarity);
+      background: color-mix(in srgb, var(--rarity) 10%, var(--surface-light));
+    }
+  }
+
+  .none {
+    justify-content: center;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+}
+
+.dot {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--rarity);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--rarity) 60%, transparent);
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.name {
+  font-size: 0.88rem;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.meta {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.stepper {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+
+  button {
+    width: 1.8rem;
+    height: 1.8rem;
+    border-radius: 6px;
+    border: 1px solid var(--border-strong);
+    background: var(--ink);
+    color: var(--text);
+    font: inherit;
+    cursor: pointer;
+
+    &:hover:not(:disabled) { border-color: var(--gold); }
+    &:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
+    &:disabled { opacity: 0.35; cursor: not-allowed; }
+  }
+
+  output {
+    min-width: 1.6rem;
+    text-align: center;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+}

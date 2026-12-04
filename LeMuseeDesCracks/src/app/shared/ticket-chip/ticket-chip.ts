@@ -8,7 +8,7 @@ import { Tickets, formatDuration } from '../../core/tickets';
   template: `
     <div class="chip" [attr.aria-label]="label()">
       <span class="chip-label">Tickets</span>
-      <span class="chip-value">{{ tickets.count() }}<small>/{{ tickets.max }}</small></span>
+      <span class="chip-value">{{ tickets.count() }}<small>/{{ tickets.max() }}</small></span>
       @if (tickets.nextIn(); as ms) {
         <span class="next">+1 dans {{ format(ms) }}</span>
       }
@@ -25,6 +25,6 @@ export class TicketChip {
 
   protected label(): string {
     const next = this.tickets.nextIn();
-    return `${this.tickets.count()} tickets sur ${this.tickets.max}` + (next ? `, prochain dans ${formatDuration(next)}` : '');
+    return `${this.tickets.count()} tickets sur ${this.tickets.max()}` + (next ? `, prochain dans ${formatDuration(next)}` : '');
   }
 }

@@ -9,6 +9,9 @@
               <span class="label">{{ entry.label }}</span>
               <span class="desc">{{ entry.description }}</span>
             </span>
+            @if (entry.badge?.(); as count) {
+              <span class="pending" [attr.aria-label]="count + ' en attente'">{{ count }}</span>
+            }
             <span class="arrow" aria-hidden="true">→</span>
           </a>
         } @else {

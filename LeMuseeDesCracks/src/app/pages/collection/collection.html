@@ -4,19 +4,34 @@
       <span aria-hidden="true">←</span> Menu
     </a>
 
-    <div class="chip">
-      <span class="chip-label">Cartes</span>
-      <span class="chip-value">{{ game.collection().length }}</span>
+    <div class="top-actions">
+      <div class="chip">
+        <span class="chip-label">Cartes</span>
+        <span class="chip-value">{{ collection.total() }}</span>
+      </div>
+      <app-profile-menu />
     </div>
   </header>
 
   <section class="panel">
     <header class="panel-header">
       <h1>Ma <span class="gold-text">Collection</span></h1>
-      <p>Toutes les cartes que vous avez invoquées</p>
+      @if (catalog.status() === 'ready') {
+        <p>{{ collection.entries().length }} cartes différentes sur {{ catalog.cards().length }}</p>
+      } @else {
+        <p>Toutes les cartes que vous avez invoquées</p>
+      }
     </header>
 
-    @if (game.collection().length === 0) {
+    @if (collection.status() === 'error') {
+      <p class="warning">Impossible de charger votre collection (serveur injoignable). Réessayez dans un instant.</p>
+    } @else if (catalog.status() === 'error') {
+      <p class="warning">Le catalogue des cartes est indisponible : les cartes sont affichées face cachée.</p>
+    }
+
+    @if (collection.status() === 'loading' && collection.entries().length === 0) {
+      <p class="loading">Chargement de votre collection…</p>
+    } @else if (collection.status() === 'ready' && collection.entries().length === 0) {
       <div class="empty">
         <p>Vous n’avez encore aucune carte.</p>
         <a appGoldButton routerLink="/casino/invocation">Faire une invocation</a>
@@ -27,7 +42,7 @@
           <li class="card-slot"><span>?</span></li>
         }
       </ul>
-    } @else {
+    } @else if (collection.entries().length > 0) {
       <ul class="counts">
         @for (entry of counts(); track entry.rarity) {
           <li [style.--rarity]="rarities[entry.rarity].color">
@@ -37,12 +52,10 @@
         }
       </ul>
 
-      <!-- TODO: show the real card (name, art, stats) once card data exists -->
       <ul class="grid">
-        @for (card of game.collection(); track card.uid) {
-          <li class="card" [style.--rarity]="rarities[card.rarity].color">
-            <span class="art" aria-hidden="true">?</span>
-            <span class="rarity">{{ rarities[card.rarity].label }}</span>
+        @for (item of items(); track item.code) {
+          <li>
+            <app-card-tile [card]="item.card" [rarity]="item.rarity" [copies]="item.copies" />
           </li>
         }
       </ul>
