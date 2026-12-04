@@ -1,0 +1,41 @@
+services:
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    env_file: .env
+    networks:
+      - app
+      - dbnet
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 512m
+
+  front:
+    image: nginxinc/nginx-unprivileged:alpine
+    restart: unless-stopped
+    ports:
+      - 127.0.0.1:8083:8080
+    networks:
+      - web
+      - app
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 128m
+
+networks:
+  web: {}
+  app:
+    internal: true
+  dbnet:
+    external: true
+    name: projet_db

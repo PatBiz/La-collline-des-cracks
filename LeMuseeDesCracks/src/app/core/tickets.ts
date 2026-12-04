@@ -2,8 +2,8 @@ import { DestroyRef, Injectable, computed, inject, signal } from '@angular/core'
 
 import { loadJson, saveJson } from './storage';
 
-export const TICKET_START = 3;
 export const TICKET_MAX = 5; // time regeneration stops at this amount
+export const TICKET_START = TICKET_MAX; // new players start full
 export const TICKET_REGEN_MS = 2 * 60 * 60 * 1000; // one ticket every 2 hours
 
 interface TicketSave {
